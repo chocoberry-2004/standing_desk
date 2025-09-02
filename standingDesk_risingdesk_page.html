@@ -1,0 +1,3678 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>rising desk</title>
+    <link rel="stylesheet" href="standingDesk.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" >
+</head>
+<body>
+
+    <header id="header">
+
+        <!-- hidden radio button -->
+
+        <input type="radio" name="rdo-btn" id="sign-in">
+
+        <input type="radio" name="rdo-btn" id="rdo-close">
+
+        <!-- sign in sign up pop up box -->
+
+        <div class="pop-up-box sign-in-box">
+            <div class="message-box">
+
+                <form class="sign-up-form to-signup">
+
+                    <div class="form-inner-container">
+                        <span class="noti">Don't you have any account ?</span>
+
+
+                        <label for="sign-up" class="to-signup-page">To create a new account</label>
+
+                        <span class="hello">Hel...lo </span>
+
+                    </div>
+                    
+                </form>
+
+                <form action="#" class="sign-in-form">
+
+                    <h1>Sign in</h1>
+
+                    <div class="inp-container">
+
+                        <i class="fa-regular fa-user profile-icon"></i>
+
+                        <input class="inp" type="email" placeholder="someone@gmail.com" required autocomplete="off" autofocus>
+
+
+
+                    </div>
+
+                    <div class="inp-container">
+
+                        <input type="checkbox" id="show-psw" checked>
+
+                        <i class="fa-solid fa-lock lock"></i>
+
+                        <!-- <i class="fa-solid fa-lock-open unlock"></i> -->
+
+                        <input class="inp psw" type="text" placeholder="Enter your password" required autocomplete="off" maxlength="8" minlength="8">
+
+                        <label for="show-psw" class="open-eye"><i class="fa-solid fa-eye  open-eye-icon"></i></label>
+
+                        <label for="show-psw" class="close-eye"><i class="fa-solid fa-eye-slash close-eye-icon"></i></label>
+
+                    </div>
+
+                    
+                    <label class="remember-psw-in"><input type="checkbox" id="remember-psw-in">Remember me</label>
+
+                    <div class="btn-container">
+
+                        <button class="form-btn">Forget Password</button>
+
+                        <input type="submit" value="Sign in" class="form-btn">
+
+                    </div>
+
+                 
+    
+                    <label for="rdo-close" class="rdo-close"><i class="fa-solid fa-xmark"></i></label>
+
+                </form>
+
+            </div>
+        </div>
+
+        <input type="radio" name="rdo-btn" id="sign-up">
+
+        <input type="radio" name="rdo-btn" id="sign-in">
+
+        <!-- sign - up - box -->
+        <div class="pop-up-box sign-up-box">
+            <div class="message-box">
+
+                <form action="#" class="sign-in-form">
+
+                    <h1>Sign up</h1>
+
+                    <!-- user name -->
+
+                    <div class="inp-container">
+
+                        <i class="fa-regular fa-user profile-icon"></i>
+
+                        <input class="inp" type="text" placeholder="User name"  required autocomplete="off">
+
+                    </div>
+
+
+                    <!-- gmail input box -->
+
+                    <div class="inp-container">
+
+                        <i class="fa-regular fa-user profile-icon"></i>
+
+                        <input class="inp" type="email" placeholder="someone@gmail.com" required autocomplete="off">
+
+                    </div>
+
+
+                    <!-- password input box -->
+
+                    <div class="inp-container">
+
+                        <input type="checkbox" id="show-psw-tosignup" checked>
+
+                        <i class="fa-solid fa-lock lock"></i>
+
+                        <!-- <i class="fa-solid fa-lock-open unlock"></i> -->
+
+                        <input class="inp psw" type="text" placeholder="Enter your password" required autocomplete="off" maxlength="8" minlength="8">
+
+                        <label for="show-psw-tosignup" class="open-eye"><i class="fa-solid fa-eye  open-eye-icon"></i></label>
+
+                        <label for="show-psw-tosignup" class="close-eye"><i class="fa-solid fa-eye-slash close-eye-icon"></i></label>
+
+                    </div>
+
+                    <!-- confirm password -->
+
+                    <div class="inp-container">
+
+                        <input type="checkbox" id="show-confirm-psw" checked>
+
+                        <i class="fa-solid fa-lock lock"></i>
+
+                        <input type="text" class="inp confirm-psw" placeholder="Confirm password" required autocomplete="off" maxlength="8" minlength="8">
+
+                        <label for="show-confirm-psw" class="open-eye"><i class="fa-solid fa-eye  open-eye-icon"></i></label>
+
+                        <label for="show-confirm-psw" class="close-eye"><i class="fa-solid fa-eye-slash close-eye-icon"></i></label>
+
+                    </div>
+
+                    <!-- remember password checkbox -->
+
+                    <label class="remember-psw-up"> <input type="checkbox" id="remember-psw-up"> Remember me</label>
+
+                    <!-- button box -->
+                    <div class="btn-container">
+
+                        <button class="form-btn">Forget Password</button>
+
+                        <input type="submit" value="sign up" class="form-btn">
+
+                    </div>
+
+                   
+                    <!-- cross buton -->
+                    <label for="rdo-close" class="rdo-close"><i class="fa-solid fa-xmark"></i></label>
+
+                    <!-- to sign up with google -->
+                    <div class="or-sep-box">
+                        <div class="or-sep"></div><span>or</span><div class="or-sep"></div>
+                    </div>
+
+                    <div class="signup-google form-btn"><img src="standing_desk_image/google.webp" class="google-icon" alt="google">Sign up with google</div>
+
+
+                </form>
+
+                
+                <form action="#" class="sign-up-form">
+
+                    <div class="form-inner-container">
+
+                        <span class="noti">Already have an account ?</span>
+
+
+                        <label for="sign-in" class="to-signup-page">To login to your account</label>
+
+                        <span class="hello">Hel...lo </span>
+                    </div>
+                    
+                </form>
+
+            </div>
+        </div>
+        
+
+        <!-- navigation bar -->
+
+        <input type="checkbox" id="menu-icon">
+
+        <nav> 
+
+            <!-- org logo -->
+            <div class="logo-container">
+                
+                <img src="standing_desk_image/standing_desk_logo_img.webp" alt="logo">
+            
+            </div>
+
+            <!-- menu-button to display side bar menu -->
+            <label for="menu-icon"> <i class="fa-solid fa-bars menu-icon"></i></label>
+
+            <!-- search-bar section -->
+            <input type="checkbox" id="show-search">
+
+            <label for="show-search"><i class="fa-solid fa-magnifying-glass search-icon"></i></label>
+
+            <div class="search-container">
+                <input type="search" placeholder="Search here">
+                <label for="show-search"><i class="fa-solid fa-magnifying-glass"></i></label>
+            </div>  <!-- search-bar section -->
+
+
+            <!-- button to display sign in and sign up forms -->
+            <div class="sign-in-sign-up">
+                    <label for="sign-in">sign in</label>
+
+                    <label for="sign-up">sign up</label>                
+            </div>
+
+            
+            <div class="signin-signup-icon">
+
+                <input type="checkbox" id="signin-signup-icon">
+
+                <label for="signin-signup-icon">
+                    <i class="fa-solid fa-user"></i>
+                </label>
+
+                <div class="signin-signup-dialog">
+                    <div>
+                        <label for="sign-in">sign in</label>
+                    </div>
+
+                    <div>
+                        <label for="sign-up">sign up</label>  
+                    </div>
+                     
+                </div>
+            </div>
+
+        </nav>
+
+
+        <!-- under navigation bar elements container -->
+
+        <div class="header-section">
+
+            <!-- left side menu window -->
+
+            <aside class="side-bar">
+                <div class="menu-container">
+                    
+                        <div class="link-list"><a href="index.html">Home</a></div>
+
+                        <div class="seperator"></div>
+
+                          <!-- risign desk tab -->
+
+                          <input type="checkbox" name="rdo-drop" id="product-left-arrow" class="left-arrow">
+
+                          <div class="link-list product-left-arrow-container active-page">                       
+  
+                              <a href="standingDesk_risingdesk_page.html">Rising Desk</a> 
+  
+                              <label for="product-left-arrow"><i class="fa-solid fa-angles-right product-left-arrow"></i></label>
+                          
+                          </div>
+  
+                          <!-- drop down box -->
+                          <div class="product-drop-down">
+                              <div class="menu-container">
+                                  <div class="link-list"><a href="standingDesk_ProductDetail.html">Product Details</a></div>
+  
+                                  <div class="seperator"></div>
+      
+                                  <div class="link-list"><a href="#">Order</a></div>
+                              </div>
+                             
+                          </div>
+  
+                          <!-- drop down box -->
+  
+                          <!-- risign desk tab -->
+  
+                          <!-- Contact us tab -->
+  
+                          <div class="seperator"></div>
+  
+                          <input type="checkbox" name="rdo-drop" id="contact-left-arrow" class="left-arrow">
+  
+                          <div class="link-list contact-left-arrow-container">
+  
+                              <a href="standindDesk_ContactUs_page.html">contact us</a>
+  
+                              <label for="contact-left-arrow"><i class="fa-solid fa-angles-right contact-left-arrow"></i></label>
+                          
+                          </div>
+  
+                          <!-- drop down box -->
+                          <div class="contact-drop-down">
+                              <div class="menu-container">
+                                  <div class="link-list"><a href="standingDesk_ProductDetail.html">About us</a></div>
+  
+                                  <div class="seperator"></div>
+      
+                                  <div class="link-list"><a href="#">About Services</a></div>
+                              </div>
+                             
+                          </div>
+  
+                           <!-- Contact us tab -->
+                            
+                        <div class="seperator"></div>
+
+                        <div class="link-list"><a href="standingDesk_HealthBenefit_page.html">Health Benefits</a></div>
+
+                        <div class="seperator"></div>
+
+                        <div class="link-list"><a href="standingDesk_basketPage.html">Basket</a></div>
+
+                </div>
+            
+            </aside>
+
+
+            <!-- Theme image -->
+
+            <div class="theme-container video-container">
+
+                <!-- <div class="background-container"> -->
+                    <!-- <img src="standing_desk_image/home_float_img-removebg-preview.webp" alt="theme image" class="theme-img"> -->
+                    
+                    <video src="standing_desk_image/theme-video.mp4" class="theme-vd" autoplay loop muted></video>
+
+                    <video src="standing_desk_image/mobile-theme-vd.mp4" class="mobile-theme-vd" autoplay loop muted></video>
+
+                    <div class="float-box">
+                        <div class="float-text">Standing Desk Ltd</div>
+
+                        <div class="float-btn"><label for="show-hide"><a href="#demovideo">Explore more...</a></label></div>
+
+                    </div>
+                <!-- </div> -->
+
+            </div>
+
+
+        </div>
+
+
+    </header>
+
+    <!-- seperator between two different section -->
+
+    <div class="belt">
+
+    <label for="show-hide"><i class="fa-solid fa-angle-down down-arrow"></i></label>
+
+    </div>
+
+    <!-- advertisement video -->
+
+    <input type="checkbox" name="#" id="show-hide">
+
+    <div class="hide"   id="demovideo">
+
+        <div class="advertisement-box">
+            <iframe  src="https://www.youtube.com/embed/Cy8YB51qgjs" title="FlexiSpot Raved by Top Youtubers" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        </div>
+    </div>
+
+
+     <!-- seperator between two different section -->
+    <div class="belt hide">
+        <label for="show-hide"><i class="fa-solid fa-angle-up down-arrow"></i></label>
+    </div>
+
+
+    <div class="arrival-title">
+        <h2>Product Types Available</h2><br>
+
+        <div class="cross-rope-container">
+            <img src="standing_desk_image/cross_rope.webp" alt="cross">
+
+            <img src="standing_desk_image/cross_rope.webp" alt="cross">
+
+            <img src="standing_desk_image/cross_rope.webp" alt="cross">
+
+            <img src="standing_desk_image/cross_rope.webp" alt="cross">
+
+            <img src="standing_desk_image/cross_rope.webp" alt="cross">
+        </div>
+        <br>
+
+        <div class="seperator"></div>
+    
+    </div>
+
+
+    <div class="promotion-option">
+
+        <div class="promo-container">
+            <a href="#toppickup">Top Pick up</a>
+
+            <a href="#trendingproduct"> Trending Products</a>
+
+            <a href="#alsogreat">Also Great</a>
+
+            <a href="#classic">Classic Preferences</a>
+
+            <a href="#modern">Modern Preferences</a>
+
+            <a href="#budget">Budget Preferences</a>
+
+        </div>
+
+    </div><br>
+
+     <div class="arrival-title" id="toppickup">
+        <h2>Top Pick up</h2><br>
+
+        <div class="cross-rope-container">
+            <img src="standing_desk_image/link_rope.webp" alt="cross">
+
+            <img src="standing_desk_image/link_rope.webp" alt="cross">
+
+            <img src="standing_desk_image/link_rope.webp" alt="cross">
+
+            <img src="standing_desk_image/link_rope.webp" alt="cross">
+
+            <img src="standing_desk_image/link_rope.webp" alt="cross">
+        </div>
+        <br>
+
+        <div class="seperator"></div>
+    
+    </div>
+
+    <div class="special-offer spec-of-one">
+
+        <audio src="standing_desk_image/multi-pop-1-188165.mp3" class="heart-pop-sound" id="pop-sound"></audio>
+
+        <div class="item">
+
+            <div class="new-n-heart">
+              
+                <input type="checkbox" id="fav1">
+
+              
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav1">
+                            <i class="fa-solid fa-heart heart" ></i>
+                        </label>
+                    </div>
+                
+
+                <img src="standing_desk_image/new-1--unscreen.gif" alt="new logo" class="new-icon">
+               
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/product_40.webp" alt="desk one" class="product-available">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                        STD-00016
+                    </div>
+    
+                    <div class="product-price">
+                        $129.99
+                    </div>
+                </div>
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-1">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-1">
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-1">
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-1" checked>
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-1">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-1"> <span>&#11088;</span> </label>
+                        <label for="r1-of-rising-desk-1"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-1"> <span>&#11088;</span> </label>
+                        <label for="r2-of-rising-desk-1"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-1"> <span>&#11088;</span> </label>
+                        <label for="r3-of-rising-desk-1"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-1"> <span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-1"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-1"> <span>&#11088;</span> </label>
+                        <label for="r5-of-rising-desk-1"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+                    High-adjustable Engineered-Wood standing desk
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+    
+            </button>
+        </div>
+
+        <div class="item">
+
+            <div class="new-n-heart">
+
+                <input type="checkbox" id="fav2">
+
+                
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav2">
+                            <i class="fa-solid fa-heart heart"></i>
+                        </label>
+                     
+                    </div>
+
+                <img  src="standing_desk_image/new-1--unscreen.gif" alt="new logo" class="new-icon">
+               
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/product_39.webp" alt="desk two" class="product-available prodt-ava-4">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                        STD-00017
+                    </div>
+    
+                    <div class="product-price">
+                        $165.99
+                    </div>
+                </div>
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-2">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-2">
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-2">
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-2" checked>
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-2">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-2"> <span>&#11088;</span> </label>
+                        <label for="r1-of-rising-desk-2"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-2"> <span>&#11088;</span> </label>
+                        <label for="r2-of-rising-desk-2"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-2"> <span>&#11088;</span> </label>
+                        <label for="r3-of-rising-desk-2"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-2"> <span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-2"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-2"> <span>&#11088;</span> </label>
+                        <label for="r5-of-rising-desk-2"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+                    Metal base Free-standing desk for office, classroom and so on.
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+            </button>        
+        </div>
+
+        <div class="item">
+
+            <div class="new-n-heart">
+
+                <input type="checkbox" id="fav3">
+
+               
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav3">
+                             <i class="fa-solid fa-heart heart" ></i>
+                        </label>
+                    </div>
+                
+                
+                <img  src="standing_desk_image/new-1--unscreen.gif" alt="new logo" class="new-icon">
+
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/product_38.webp" alt="desk three" class="product-available">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                        STP-00018
+                    </div>
+    
+                    <div class="product-price">
+                        $179.99
+                    </div>
+                </div>
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-3">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-3">
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-3">
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-3" checked>
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-3">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-3"> <span>&#11088;</span> </label>
+                        <label for="r1-of-rising-desk-3"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-3"> <span>&#11088;</span> </label>
+                        <label for="r2-of-rising-desk-3"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-3"> <span>&#11088;</span> </label>
+                        <label for="r3-of-rising-desk-3"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-3"> <span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-3"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-3"> <span>&#11088;</span> </label>
+                        <label for="r5-of-rising-desk-3"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+                    Height-adjustable standing desk with alloy Steel base material.
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+            </button>        
+        </div>
+
+        <div class="item">
+
+            <div class="new-n-heart">
+
+                <input type="checkbox" id="fav4">
+
+                
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav4">
+                            <i class="fa-solid fa-heart heart" ></i>
+                        </label>
+                       
+                    </div>
+                
+                <img  src="standing_desk_image/new-1--unscreen.gif" alt="new logo" class="new-icon">
+
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/product_37.webp" alt="desk four" class="product-available prodt-ava-4">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                        STD-00019
+                    </div>
+    
+                    <div class="product-price">
+                        $222.99
+                    </div>
+                </div>
+
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-4">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-4">
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-4">
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-4" checked>
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-4">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-4"> <span>&#11088;</span></label>
+                        <label for="r1-of-rising-desk-4"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-4"> <span>&#11088;</span> </label>
+                        <label for="r2-of-rising-desk-4"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-4"> <span>&#11088;</span> </label>
+                        <label for="r3-of-rising-desk-4"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-4"> <span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-4"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-4"> <span>&#11088;</span> </label>
+                        <label for="r5-of-rising-desk-4"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+                    High Rise Wood standing desk <br> with two worksurface tracys
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+            </button>        
+        </div>
+
+        <div class="item">
+
+            <div class="new-n-heart">
+
+                <input type="checkbox" id="fav5">
+
+               
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav5">
+                            <i class="fa-solid fa-heart heart" ></i>
+                        </label>
+                    </div>
+               
+                
+                <img  src="standing_desk_image/new-1--unscreen.gif" alt="new logo" class="new-icon">
+
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/product_36.webp" alt="desk three" class="product-available">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                       STD-00020
+                    </div>
+    
+                    <div class="product-price">
+                        $106.65
+                    </div>
+                </div>
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-5">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-5">
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-5">
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-5" checked>
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-5">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-5"> <span>&#11088;</span> </label>
+                        <label for="r1-of-rising-desk-5"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-5"> <span>&#11088;</span> </label>
+                        <label for="r2-of-rising-desk-5"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-5"> <span>&#11088;</span></label>
+                        <label for="r3-of-rising-desk-5"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-5"> <span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-5"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-5"><span>&#11088;</span> </label>
+                        <label for="r5-of-rising-desk-5"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+                    Standing desk for speech and lecturing
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+    
+            </button>
+        </div>
+
+        <div class="item">
+
+            <div class="new-n-heart">
+
+                <input type="checkbox" id="fav6">
+
+                
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav6">
+                            <i class="fa-solid fa-heart heart" ></i>
+                        </label>                       
+                    </div>
+                
+                <img  src="standing_desk_image/new-1--unscreen.gif" alt="new logo" class="new-icon">
+
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/product_35.webp" alt="desk three" class="product-available">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                       STD-00021
+                    </div>
+    
+                    <div class="product-price">
+                        $129.68
+                    </div>
+                </div>
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-6">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-6">
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-6">
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-6" checked>
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-6">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-6"> <span>&#11088;</span> </label>
+                        <label for="r1-of-rising-desk-6"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-6"> <span>&#11088;</span> </label>
+                        <label for="r2-of-rising-desk-6"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-6"> <span>&#11088;</span> </label>
+                        <label for="r3-of-rising-desk-6"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-6"> <span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-6"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-6"> <span>&#11088;</span> </label>
+                        <label for="r5-of-rising-desk-6"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+                    Mind reader standing desk laptop standi
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+            </button>
+        </div>
+
+ 
+
+    </div>
+
+    <div class="arrival-title" id="trendingproduct">
+        <h2>Trending Products</h2><br>
+
+        <div class="cross-rope-container">
+            <img src="standing_desk_image/link_rope.webp" alt="cross">
+
+            <img src="standing_desk_image/link_rope.webp" alt="cross">
+
+            <img src="standing_desk_image/link_rope.webp" alt="cross">
+
+            <img src="standing_desk_image/link_rope.webp" alt="cross">
+
+            <img src="standing_desk_image/link_rope.webp" alt="cross">
+        </div>
+        <br>
+
+        <div class="seperator"></div>
+    
+    </div>
+
+
+    <div class="special-offer">
+
+
+        <div class="item">
+
+            <div class="new-n-heart">
+              
+                <input type="checkbox" id="fav7">
+
+                
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav7">
+                            <i class="fa-solid fa-heart heart" ></i>
+                        </label>
+                        
+                    </div>
+
+                <img src="standing_desk_image/new.webp" alt="new logo" class="new-icon">
+               
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/product_34.webp" alt="desk one" class="product-available prodt-ava-4">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                       STD-00022
+                    </div>
+    
+                    <div class="product-price">
+                        $48.12
+                    </div>
+                </div>
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-7">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-7">
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-7">
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-7" checked>
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-7">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-7"> <span>&#11088;</span> </label>
+                        <label for="r1-of-rising-desk-7"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-7"> <span>&#11088;</span> </label>
+                        <label for="r2-of-rising-desk-7"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-7"> <span>&#11088;</span> </label>
+                        <label for="r3-of-rising-desk-7"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-7"> <span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-7"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-7"> <span>&#11088;</span> </label>
+                        <label for="r5-of-rising-desk-7"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+                    Sit to stand Mobile Laptop standing desk
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+            </button>        
+        </div>
+
+        <div class="item">
+
+            <div class="new-n-heart">
+
+                <input type="checkbox" id="fav8">
+
+                
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav8">
+                            <i class="fa-solid fa-heart heart"></i>
+                        </label>
+                       
+                    </div>
+
+                <img src="standing_desk_image/new.webp" alt="new logo" class="new-icon">
+               
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/product_33.webp" alt="desk two" class="product-available prodt-ava-4">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                        STD-00023
+                    </div>
+    
+                    <div class="product-price">
+                        $222.99
+                    </div>
+                </div>
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-8">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-8">
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-8">
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-8" checked>
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-8">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-8"> <span>&#11088;</span>> </label>
+                        <label for="r1-of-rising-desk-8"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-8"> <span>&#11088;</span></label>
+                        <label for="r2-of-rising-desk-8"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-8"> <span>&#11088;</span> </label>
+                        <label for="r3-of-rising-desk-8"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-8"> <span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-8"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-8"> <span>&#11088;</span> </label>
+                        <label for="r5-of-rising-desk-8"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+                    Mobile Small Standing Desk with rolling wheels
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+            </button>        
+        </div>
+
+        <div class="item">
+
+            <div class="new-n-heart">
+
+                <input type="checkbox" id="fav9">
+
+                
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav9">
+                            <i class="fa-solid fa-heart heart" ></i>
+                        </label>
+                      
+                    </div>
+                
+                <img src="standing_desk_image/new.webp" alt="new logo" class="new-icon">
+
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/product_32.webp" alt="desk three" class="product-available prodt-ava-4">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                       STD-00024
+                    </div>
+    
+                    <div class="product-price">
+                        $155.02
+                    </div>
+                </div>
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-9">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-9">
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-9">
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-9" checked>
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-9">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-9"> <span>&#11088;</span> </label>
+                        <label for="r1-of-rising-desk-9"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-9"> <span>&#11088;</span> </label>
+                        <label for="r2-of-rising-desk-9"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-9"> <span>&#11088;</span> </label>
+                        <label for="r3-of-rising-desk-9"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-9"> <span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-9"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-9"> <span>&#11088;</span> </label>
+                        <label for="r5-of-rising-desk-9"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+                    Union & Scale Staples Essentials 24-inch
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+            </button>        
+        </div>
+
+        <div class="item">
+
+            <div class="new-n-heart">
+
+                <input type="checkbox" id="fav10">
+
+                
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav10">
+                            <i class="fa-solid fa-heart heart" ></i>
+                        </label>
+                       
+                    </div>
+                
+                <img src="standing_desk_image/new.webp" alt="new logo" class="new-icon">
+
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/product_31.webp" alt="desk four" class="product-available">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                        STD-00025
+                    </div>
+    
+                    <div class="product-price">
+                        $224.00
+                    </div>
+                </div>
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-10">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-10">
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-10">
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-10" checked>
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-10">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-10"> <span>&#11088;</span> </label>
+                        <label for="r1-of-rising-desk-10"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-10"> <span>&#11088;</span> </label>
+                        <label for="r2-of-rising-desk-10"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-10"> <span>&#11088;</span> </label>
+                        <label for="r3-of-rising-desk-10"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-10"> <span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-10"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-10"> <span>&#11088;</span> </label>
+                        <label for="r5-of-rising-desk-10"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+                    Stand up desk Store AirRise Pro two tier
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+            </button>        
+        </div>
+
+        <div class="item">
+
+            <div class="new-n-heart">
+
+                <input type="checkbox" id="fav11">
+
+                
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav11">
+                            <i class="fa-solid fa-heart heart" ></i>
+                        </label>
+                        
+                    </div>
+                
+                <img src="standing_desk_image/new.webp" alt="new logo" class="new-icon">
+
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/product_30.webp" alt="desk three" class="product-available prodt-ava-4">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                       STD-00026
+                    </div>
+    
+                    <div class="product-price">
+                        $129.61
+                    </div>
+                </div>
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-11">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-11">
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-11">
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-11" checked>
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-11">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-11"> <span>&#11088;</span> </label>
+                        <label for="r1-of-rising-desk-11"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-11"> <span>&#11088;</span> </label>
+                        <label for="r2-of-rising-desk-11"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-11"> <span>&#11088;</span> </label>
+                        <label for="r3-of-rising-desk-11"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-11"> <span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-11"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-11"> <span>&#11088;</span> </label>
+                        <label for="r5-of-rising-desk-11"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+                    Rocelco 32" Height Adjustable Standing Desk Converter
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+            </button>        
+        </div>
+
+        <div class="item">
+
+            <div class="new-n-heart">
+
+                <input type="checkbox" id="fav12">
+
+                
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav12">
+                            <i class="fa-solid fa-heart heart" ></i>
+                        </label>
+                        
+                    </div>
+                
+                <img src="standing_desk_image/new.webp" alt="new logo" class="new-icon">
+
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/product_29.webp" alt="desk three" class="product-available">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                        STD-00027
+                    </div>
+    
+                    <div class="product-price">
+                        $45.90
+                    </div>
+                </div>
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-12">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-12">
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-12">
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-12" checked>
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-12">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-12"> <span>&#11088;</span> </label>
+                        <label for="r1-of-rising-desk-12"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-12"> <span>&#11088;</span> </label>
+                        <label for="r2-of-rising-desk-12"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-12"> <span>&#11088;</span> </label>
+                        <label for="r3-of-rising-desk-12"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-12"> <span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-12"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-12"> <span>&#11088;</span> </label>
+                        <label for="r5-of-rising-desk-12"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+                    Laptop Bed Tray Standing Desk
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+    
+            </button>        
+        </div>
+    
+
+    </div>
+
+    <section class="arrival-title" id="alsogreat">
+        <h2>Also Great</h2><br>
+
+        <div class="cross-rope-container">
+            <img src="standing_desk_image/link_rope.webp" alt="cross">
+
+            <img src="standing_desk_image/link_rope.webp" alt="cross">
+
+            <img src="standing_desk_image/link_rope.webp" alt="cross">
+
+            <img src="standing_desk_image/link_rope.webp" alt="cross">
+
+            <img src="standing_desk_image/link_rope.webp" alt="cross">
+        </div>
+        <br>
+
+        <div class="seperator"></div>
+    
+    </section>
+
+    <div class="special-offer">
+
+
+        <div class="item">
+
+            <div class="new-n-heart">
+              
+                <input type="checkbox" id="fav13">
+
+                
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav13">
+                            <i class="fa-solid fa-heart heart" ></i>
+                        </label>
+                        
+                    </div>
+
+                <img src="standing_desk_image/new.webp" alt="new logo" class="new-icon">
+               
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/product_28.webp" alt="desk one" class="product-available">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                        STD-00028
+                    </div>
+    
+                    <div class="product-price">
+                        $35.35
+                    </div>
+                </div>
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-13">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-13">
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-13" checked>
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-13">
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-13">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-13"> <span>&#11088;</span> </label>
+                        <label for="r1-of-rising-desk-13"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-13"><span>&#11088;</span></label>
+                        <label for="r2-of-rising-desk-13"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-13"> <span>&#11088;</span> </label>
+                        <label for="r3-of-rising-desk-13"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-13"> <span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-13"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-13"> <span>&#11088;</span> </label>
+                        <label for="r5-of-rising-desk-13"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+                    Pyle Portable Dual Laptop Standing Desk
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+            </button>        
+        </div>
+
+        <div class="item">
+
+            <div class="new-n-heart">
+
+                <input type="checkbox" id="fav14">
+
+                
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav14">
+                            <i class="fa-solid fa-heart heart"></i>
+                        </label>
+                        
+                    </div>
+
+                <img src="standing_desk_image/new.webp" alt="new logo" class="new-icon">
+               
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/product_27.webp" alt="desk two" class="product-available prodt-ava-4">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                        STD-00029
+                    </div>
+    
+                    <div class="product-price">
+                        $433.61
+                    </div>
+                </div>
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-14">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-14">
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-14" checked>
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-14">
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-14">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-14"> <span>&#11088;</span> </label>
+                        <label for="r1-of-rising-desk-14"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-14"> <span>&#11088;</span> </label>
+                        <label for="r2-of-rising-desk-14"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-14"> <span>&#11088;</span></label>
+                        <label for="r3-of-rising-desk-14"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-14"> <span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-14"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-14"> <span>&#11088;</span> </label>
+                        <label for="r5-of-rising-desk-14"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+                    AlphaBetter Student Standing Desk with Storage
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+            </button>        
+        </div>
+
+        <div class="item">
+
+            <div class="new-n-heart">
+
+                <input type="checkbox" id="fav15">
+
+                
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav15">
+                            <i class="fa-solid fa-heart heart" ></i>
+                        </label>
+                       
+                    </div>
+                
+                <img src="standing_desk_image/new.webp" alt="new logo" class="new-icon">
+
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/product_24-depositphotos-bgremover.webp" alt="desk three" class="product-available">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                        STD-00030
+                    </div>
+    
+                    <div class="product-price">
+                        $363.06
+                    </div>
+                </div>
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-15">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-15">
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-15" checked>
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-15">
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-15">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-15"> <span>&#11088;</span> </label>
+                        <label for="r1-of-rising-desk-15"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-15"> <span>&#11088;</span> </label>
+                        <label for="r2-of-rising-desk-15"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-15"> <span>&#11088;</span> </label>
+                        <label for="r3-of-rising-desk-15"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-15"> <span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-15"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-15"> <span>&#11088;</span> </label>
+                        <label for="r5-of-rising-desk-15"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+                    Work-fit-Z small standing desk
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+            </button>        
+        </div>
+
+        <div class="item">
+
+            <div class="new-n-heart">
+
+                <input type="checkbox" id="fav16">
+
+                
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav16">
+                            <i class="fa-solid fa-heart heart" ></i>
+                        </label>
+                        
+                    </div>
+                
+                <img src="standing_desk_image/new.webp" alt="new logo" class="new-icon">
+
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/product_23.webp" alt="desk four" class="product-available">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                        STD-00031
+                    </div>
+    
+                    <div class="product-price">
+                        $222.00
+                    </div>
+                </div>
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-16">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-16">
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-16" checked>
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-16">
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-16">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-16"> <span>&#11088;</span> </label>
+                        <label for="r1-of-rising-desk-16"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-16"> <span>&#11088;</span> </label>
+                        <label for="r2-of-rising-desk-16"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-16"> <span>&#11088;</span> </label>
+                        <label for="r3-of-rising-desk-16"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-16"> <span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-16"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-16"> <span>&#11088;</span> </label>
+                        <label for="r5-of-rising-desk-16"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+                    3M Precision Standing Desk
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+    
+            </button>        
+        </div>
+
+        <div class="item">
+
+            <div class="new-n-heart">
+
+                <input type="checkbox" id="fav17">
+
+                
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav17">
+                            <i class="fa-solid fa-heart heart" ></i>
+                        </label>
+                        
+                    </div>
+                
+                <img src="standing_desk_image/new.webp" alt="new logo" class="new-icon">
+
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/product_22.webp" alt="desk three" class="product-available">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                        STD-00032
+                    </div>
+    
+                    <div class="product-price">
+                        $298.35
+                    </div>
+                </div>
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-17">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-17">
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-17" checked>
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-17">
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-17">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-17"> <span>&#11088;</span> </label>
+                        <label for="r1-of-rising-desk-17"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-17"> <span>&#11088;</span> </label>
+                        <label for="r2-of-rising-desk-17"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-17"><span>&#11088;</span> </label>
+                        <label for="r3-of-rising-desk-17"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-17"> <span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-17"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-17"> <span>&#11088;</span> </label>
+                        <label for="r5-of-rising-desk-17"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+                    Height Adjustable Mobile School Standing Desk
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+            </button>        
+        </div>
+
+        <div class="item">
+
+            <div class="new-n-heart">
+
+                <input type="checkbox" id="fav18">
+
+                
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav18">
+                            <i class="fa-solid fa-heart heart" ></i>
+                        </label>
+                        
+                    </div>
+                
+                <img src="standing_desk_image/new.webp" alt="new logo" class="new-icon">
+
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/product_21.webp" alt="desk three" class="product-available">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                        STD-00033
+                    </div>
+    
+                    <div class="product-price">
+                        $120
+                    </div>
+                </div>
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-18">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-18">
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-18" checked>
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-18">
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-18">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-18"> <span>&#11088;</span></label>
+                        <label for="r1-of-rising-desk-18"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-18"> <span>&#11088;</span> </label>
+                        <label for="r2-of-rising-desk-18"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-18"> <span>&#11088;</span> </label>
+                        <label for="r3-of-rising-desk-18"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-18"> <span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-18"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-18"> <span>&#11088;</span> </label>
+                        <label for="r5-of-rising-desk-18"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+                    Adjustable Height Rolling Standing Desk with Lock
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+            </button>        
+        </div>
+
+    
+
+    </div>
+
+    <section class="arrival-title" id="classic">
+        <h2>Classic Preferences</h2><br>
+
+        <div class="cross-rope-container">
+            <img src="standing_desk_image/link_rope.webp" alt="cross">
+
+            <img src="standing_desk_image/link_rope.webp" alt="cross">
+
+            <img src="standing_desk_image/link_rope.webp" alt="cross">
+
+            <img src="standing_desk_image/link_rope.webp" alt="cross">
+
+            <img src="standing_desk_image/link_rope.webp" alt="cross">
+        </div>
+        <br>
+
+        <div class="seperator"></div>
+    
+    </section>
+
+    <div class="special-offer">
+
+        <div class="item">
+
+            <div class="new-n-heart">
+              
+                <input type="checkbox" id="fav19">
+
+               
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav19">
+                            <i class="fa-solid fa-heart heart" ></i>
+                        </label>
+                    </div>
+                
+
+                <img src="standing_desk_image/new.webp" alt="new logo" class="new-icon">
+               
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/product_19.webp" alt="desk one" class="product-available">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                        STD-00034
+                    </div>
+    
+                    <div class="product-price">
+                        $211.63
+                    </div>
+                </div>
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-19">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-19" checked>
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-19">
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-19">
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-19">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-19"> <span>&#11088;</span> </label>
+                        <label for="r1-of-rising-desk-19"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-19"> <span>&#11088;</span> </label>
+                        <label for="r2-of-rising-desk-19"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-19"> <span>&#11088;</span> </label>
+                        <label for="r3-of-rising-desk-19"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-19"> <span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-19"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-19"> <span>&#11088;</span> </label>
+                        <label for="r5-of-rising-desk-19"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+                    Joy worker small electric standing desk with wheels
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+            </button>        
+        </div>
+
+        <div class="item">
+
+            <div class="new-n-heart">
+
+                <input type="checkbox" id="fav20">
+
+                
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav20">
+                            <i class="fa-solid fa-heart heart"></i>
+                        </label>
+                        
+                    </div>
+
+                <img src="standing_desk_image/new.webp" alt="new logo" class="new-icon">
+               
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/product_18.webp" alt="desk two" class="product-available">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                        STD-00035
+                    </div>
+    
+                    <div class="product-price">
+                        $517.99
+                    </div>
+                </div>
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-20">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-20" checked>
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-20">
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-20">
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-20">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-20"> <span>&#11088;</span> </label>
+                        <label for="r1-of-rising-desk-20"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-20"> <span>&#11088;</span> </label>
+                        <label for="r2-of-rising-desk-20"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-20"> <span>&#11088;</span> </label>
+                        <label for="r3-of-rising-desk-20"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-20"> <span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-20"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-20"> <span>&#11088;</span>> </label>
+                        <label for="r5-of-rising-desk-20"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+
+                    Dual monitor Standing Desk and power strip holder
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+    
+            </button>        
+        </div>
+
+        <div class="item">
+
+            <div class="new-n-heart">
+
+                <input type="checkbox" id="fav21">
+
+                
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav21">
+                            <i class="fa-solid fa-heart heart" ></i>
+                        </label>
+                        
+                    </div>
+                
+                <img src="standing_desk_image/new.webp" alt="new logo" class="new-icon">
+
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/product_17.webp" alt="desk three" class="product-available">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                        STD-00036
+                    </div>
+    
+                    <div class="product-price">
+                        $113.1
+                    </div>
+                </div>
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-21">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-21" checked>
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-21">
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-21">
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-21">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-21"> <span>&#11088;</span> </label>
+                        <label for="r1-of-rising-desk-21"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-21"> <span>&#11088;</span> </label>
+                        <label for="r2-of-rising-desk-21"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-21"> <span>&#11088;</span></label>
+                        <label for="r3-of-rising-desk-21"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-21"> <span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-21"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-21"> <span>&#11088;</span> </label>
+                        <label for="r5-of-rising-desk-21"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+                    Soges Home Office Desk for computer
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+            </button>        
+        </div>
+
+        <div class="item">
+
+            <div class="new-n-heart">
+
+                <input type="checkbox" id="fav22">
+
+                
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav22">
+                            <i class="fa-solid fa-heart heart" ></i>
+                        </label>
+                        
+                    </div>
+                
+                <img src="standing_desk_image/new.webp" alt="new logo" class="new-icon">
+
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/product_16.webp" alt="desk four" class="product-available">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                        STD-00037
+                    </div>
+    
+                    <div class="product-price">
+                        $188.48
+                    </div>
+                </div>
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-22">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-22" checked>
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-22">
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-22">
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-22">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-22"> <span>&#11088;</span> </label>
+                        <label for="r1-of-rising-desk-22"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-22"> <span>&#11088;</span> </label>
+                        <label for="r2-of-rising-desk-22"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-22"><span>&#11088;</span> </label>
+                        <label for="r3-of-rising-desk-22"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-22"><span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-22"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-22"> <span>&#11088;</span> </label>
+                        <label for="r5-of-rising-desk-22"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+                    Joy worker height adjustable rolling laptop desk
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+            </button>        
+        </div>
+
+        <div class="item">
+
+            <div class="new-n-heart">
+
+                <input type="checkbox" id="fav23">
+
+                
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav23">
+                            <i class="fa-solid fa-heart heart" ></i>
+                        </label>
+                        
+                    </div>
+                
+                <img src="standing_desk_image/new.webp" alt="new logo" class="new-icon">
+
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/product_14.webp" alt="desk three" class="product-available">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                        STD-00038
+                    </div>
+    
+                    <div class="product-price">
+                        $325.99
+                    </div>
+                </div>
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-23">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-23" checked>
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-23">
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-23">
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-23">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-23"><span>&#11088;</span></label>
+                        <label for="r1-of-rising-desk-23"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-23"> <span>&#11088;</span> </label>
+                        <label for="r2-of-rising-desk-23"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-23"> <span>&#11088;</span> </label>
+                        <label for="r3-of-rising-desk-23"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-23"> <span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-23"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-23"> <span>&#11088;</span> </label>
+                        <label for="r5-of-rising-desk-23"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+                    Industrial Computer desk
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+            </button>        
+        </div>
+
+        <div class="item">
+
+            <div class="new-n-heart">
+
+                <input type="checkbox" id="fav24">
+
+                
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav24">
+                            <i class="fa-solid fa-heart heart" ></i>
+                        </label>
+                        
+                    </div>
+                
+                <img src="standing_desk_image/new.webp" alt="new logo" class="new-icon">
+
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/product_13-removebg-preview.webp" alt="desk three" class="product-available prodt-ava-4">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                        STD-00039
+                    </div>
+    
+                    <div class="product-price">
+                        $205.99
+                    </div>
+                </div>
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-24">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-24" checked>
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-24">
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-24">
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-24">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-24"> <span>&#11088;</span> </label>
+                        <label for="r1-of-rising-desk-24"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-24"> <span>&#11088;</span> </label>
+                        <label for="r2-of-rising-desk-24"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-24"> <span>&#11088;</span> </label>
+                        <label for="r3-of-rising-desk-24"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-24"> <span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-24"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-24"> <span>&#11088;</span> </label>
+                        <label for="r5-of-rising-desk-24"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+                    Computer desk and bookshelf set
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+            </button>        
+        </div>
+
+    
+
+    </div>
+
+    <section class="arrival-title" id="modern">
+        <h2>Modern Preferences</h2><br>
+
+        <div class="cross-rope-container">
+            <img src="standing_desk_image/link_rope.webp" alt="cross">
+
+            <img src="standing_desk_image/link_rope.webp" alt="cross">
+
+            <img src="standing_desk_image/link_rope.webp" alt="cross">
+
+            <img src="standing_desk_image/link_rope.webp" alt="cross">
+
+            <img src="standing_desk_image/link_rope.webp" alt="cross">
+        </div>
+        <br>
+
+        <div class="seperator"></div>
+    
+    </section>
+
+    <div class="special-offer">
+
+
+        <div class="item">
+
+            <div class="new-n-heart">
+              
+                <input type="checkbox" id="fav25">
+
+               
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav25">
+                            <i class="fa-solid fa-heart heart" ></i>
+                        </label>
+                    </div>
+                
+
+                <img src="standing_desk_image/new.webp" alt="new logo" class="new-icon">
+               
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/product_12-removebg-preview.webp" alt="desk one" class="product-available">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                        STD-00040
+                    </div>
+    
+                    <div class="product-price">
+                        $477.79
+                    </div>
+                </div>
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-25">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-25" checked>
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-25">
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-25">
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-25">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-25"> <span>&#11088;</span> </label>
+                        <label for="r1-of-rising-desk-25"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-25"> <span>&#11088;</span> </label>
+                        <label for="r2-of-rising-desk-25"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-25"> <span>&#11088;</span> </label>
+                        <label for="r3-of-rising-desk-25"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-25"> <span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-25"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-25"> <span>&#11088;</span> </label>
+                        <label for="r5-of-rising-desk-25"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+                    Standup -SCC40 - WB
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+            </button>        
+        </div>
+
+        <div class="item">
+
+            <div class="new-n-heart">
+
+                <input type="checkbox" id="fav26">
+
+                
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav26">
+                            <i class="fa-solid fa-heart heart"></i>
+                        </label>
+                        
+                    </div>
+                
+
+                <img src="standing_desk_image/new.webp" alt="new logo" class="new-icon">
+               
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/product_11.webp" alt="desk two" class="product-available prodt-ava-4">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                        STD-00041
+                    </div>
+    
+                    <div class="product-price">
+                        $158.99
+                    </div>
+                </div>
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-26">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-26" checked>
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-26">
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-26">
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-26">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-26"> <span>&#11088;</span> </label>
+                        <label for="r1-of-rising-desk-26"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-26"> <span>&#11088;</span> </label>
+                        <label for="r2-of-rising-desk-26"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-26"> <span>&#11088;</span> </label>
+                        <label for="r3-of-rising-desk-26"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-26"> <span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-26"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-26"> <span>&#11088;</span> </label>
+                        <label for="r5-of-rising-desk-26"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+                    Classic Solid Top height Adjustable mobile standing desk
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+            </button>        
+        </div>
+
+        <div class="item">
+
+            <div class="new-n-heart">
+
+                <input type="checkbox" id="fav27">
+
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav27">
+                            <i class="fa-solid fa-heart heart" ></i>
+                        </label>
+                    </div>
+                
+                
+                <img src="standing_desk_image/new.webp" alt="new logo" class="new-icon">
+
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/product_10.webp" alt="desk three" class="product-available">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                        STD-00042
+                    </div>
+    
+                    <div class="product-price">
+                        $153.39
+                    </div>
+                </div>
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-27">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-27" checked>
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-27">
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-27">
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-27">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-27"> <span>&#11088;</span> </label>
+                        <label for="r1-of-rising-desk-27"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-27"> <span>&#11088;</span> </label>
+                        <label for="r2-of-rising-desk-27"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-27"> <span>&#11088;</span> </label>
+                        <label for="r3-of-rising-desk-27"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-27"> <span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-27"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-27"><span>&#11088;</span> </label>
+                        <label for="r5-of-rising-desk-27"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+                    Fellow Lotus DX Sit-Stand Workstation
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+            </button>        
+        </div>
+
+        <div class="item">
+
+            <div class="new-n-heart">
+
+                <input type="checkbox" id="fav28">
+
+                
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav28">
+                            <i class="fa-solid fa-heart heart" ></i>
+                        </label>
+                       
+                    </div>
+                
+                <img src="standing_desk_image/new.webp" alt="new logo" class="new-icon">
+
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/product_9.webp" alt="desk four" class="product-available">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                        STD-00043
+                    </div>
+    
+                    <div class="product-price">
+                        $172.99
+                    </div>
+                </div>
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-28">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-28" checked>
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-28">
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-28">
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-28">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-28"> <span>&#11088;</span> </label>
+                        <label for="r1-of-rising-desk-28"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-28"> <span>&#11088;</span> </label>
+                        <label for="r2-of-rising-desk-28"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-28"> <span>&#11088;</span> </label>
+                        <label for="r3-of-rising-desk-28"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-28"> <span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-28"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-28"> <span>&#11088;</span> </label>
+                        <label for="r5-of-rising-desk-28"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+                    Small folding computer desk, simple assembly
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+            </button>        
+        </div>
+
+        <div class="item">
+
+            <div class="new-n-heart">
+
+                <input type="checkbox" id="fav29">
+
+              
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav29">
+                            <i class="fa-solid fa-heart heart" ></i>
+                        </label>
+                    </div>
+               
+                
+                <img src="standing_desk_image/new.webp" alt="new logo" class="new-icon">
+
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/product_8-removebg-preview.webp" alt="desk three" class="product-available">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                        STD-00044
+                    </div>
+    
+                    <div class="product-price">
+                        $175.15
+                    </div>
+                </div>
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-29">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-29" checked>
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-29">
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-29">
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-29">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-29"> <span>&#11088;</span></label>
+                        <label for="r1-of-rising-desk-29"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-29"> <span>&#11088;</span></label>
+                        <label for="r2-of-rising-desk-29"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-29"> <span>&#11088;</span> </label>
+                        <label for="r3-of-rising-desk-29"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-29"> <span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-29"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-29"> <span>&#11088;</span> </label>
+                        <label for="r5-of-rising-desk-29"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+                   Mobile standing desk for office
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+            </button>        
+        </div>
+
+        <div class="item">
+
+            <div class="new-n-heart">
+
+                <input type="checkbox" id="fav30">
+
+                
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav30">
+                            <i class="fa-solid fa-heart heart" ></i>
+                        </label>
+                       
+                    </div>
+                
+                <img src="standing_desk_image/new.webp" alt="new logo" class="new-icon">
+
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/product_7-removebg-preview.webp" alt="desk three" class="product-available">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                        STD-00045
+                    </div>
+    
+                    <div class="product-price">
+                        $122.99
+                    </div>
+                </div>
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-30">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-30">
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-30" checked>
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-30">
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-30">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-30"> <span>&#11088;</span> </label>
+                        <label for="r1-of-rising-desk-30"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-30"> <span>&#11088;</span> </label>
+                        <label for="r2-of-rising-desk-30"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-30"> <span>&#11088;</span> </label>
+                        <label for="r3-of-rising-desk-30"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-30"> <span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-30"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-30"> <span>&#11088;</span> </label>
+                        <label for="r5-of-rising-desk-30"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+                    High Rise Wood standing desk <br> with two worksurface tracys
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+            </button>        
+        </div>
+
+    
+
+    </div>
+
+    <section class="arrival-title" id="budget">
+        <h2>Budget Preferences</h2><br>
+
+        <div class="cross-rope-container">
+            <img src="standing_desk_image/link_rope.webp" alt="cross">
+
+            <img src="standing_desk_image/link_rope.webp" alt="cross">
+
+            <img src="standing_desk_image/link_rope.webp" alt="cross">
+
+            <img src="standing_desk_image/link_rope.webp" alt="cross">
+
+            <img src="standing_desk_image/link_rope.webp" alt="cross">
+        </div>
+        <br>
+
+        <div class="seperator"></div>
+    
+    </section>
+
+    
+    <div class="special-offer">
+
+
+        <div class="item">
+
+            <div class="new-n-heart">
+              
+                <input type="checkbox" id="fav31">
+
+               
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav31">
+                            <i class="fa-solid fa-heart heart" ></i>
+                        </label>
+                    </div>
+               
+
+                <img src="standing_desk_image/new.webp" alt="new logo" class="new-icon">
+               
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/four_stand.webp" alt="desk one" class="product-available">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                        STD-00046
+                    </div>
+    
+                    <div class="product-price">
+                        $132.99
+                    </div>
+                </div>
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-31">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-31" checked>
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-31">
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-31">
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-31">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-31"> <span>&#11088;</span> </label>
+                        <label for="r1-of-rising-desk-31"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-31"> <span>&#11088;</span> </label>
+                        <label for="r2-of-rising-desk-31"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-31"> <span>&#11088;</span> </label>
+                        <label for="r3-of-rising-desk-31"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-31"> <span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-31"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-31"> <span>&#11088;</span> </label>
+                        <label for="r5-of-rising-desk-31"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+                    
+                    Dual Stand Height rise standing desk
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+            </button>        
+        </div>
+
+        <div class="item">
+
+            <div class="new-n-heart">
+
+                <input type="checkbox" id="fav32">
+
+                
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav32">
+                            <i class="fa-solid fa-heart heart"></i>
+                        </label>
+                       
+                    </div>
+
+                <img src="standing_desk_image/new.webp" alt="new logo" class="new-icon">
+               
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/Invigo-Cherry-Sit-Stand-Desk.webp" alt="desk two" class="product-available">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                        STD-00047
+                    </div>
+    
+                    <div class="product-price">
+                        $325.55
+                    </div>
+                </div>
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-32">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-32" checked>
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-32">
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-32">
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-32">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-32"> <span>&#11088;</span> </label>
+                        <label for="r1-of-rising-desk-32"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-32"> <span>&#11088;</span> </label>
+                        <label for="r2-of-rising-desk-32"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-32"> <span>&#11088;</span> </label>
+                        <label for="r3-of-rising-desk-32"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-32"> <span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-32"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-32"> <span>&#11088;</span> </label>
+                        <label for="r5-of-rising-desk-32"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+                    Wooden desk with height adjustable stands
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+            </button>        
+        </div>
+
+        <div class="item">
+
+            <div class="new-n-heart">
+
+                <input type="checkbox" id="fav33">
+
+               
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav33">
+                            <i class="fa-solid fa-heart heart" ></i>
+                        </label>
+                    </div>
+             
+                
+                <img src="standing_desk_image/new.webp" alt="new logo" class="new-icon">
+
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/wood_desk-removebg-preview.webp" alt="desk three" class="product-available">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                        STD-00048
+                    </div>
+    
+                    <div class="product-price">
+                        $255.99
+                    </div>
+                </div>
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-33">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-33" checked>
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-33">
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-33">
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-33">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-33"> <span>&#11088;</span> </label>
+                        <label for="r1-of-rising-desk-33"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-33"> <span>&#11088;</span> </label>
+                        <label for="r2-of-rising-desk-33"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-33"> <span>&#11088;</span> </label>
+                        <label for="r3-of-rising-desk-33"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-33"> <span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-33"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-33"> <span>&#11088;</span> </label>
+                        <label for="r5-of-rising-desk-33"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+                    High Rise Wood standing desk <br> with three drawers
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+            </button>        
+        </div>
+
+        <div class="item">
+
+            <div class="new-n-heart">
+
+                <input type="checkbox" id="fav34">
+
+                
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav34">
+                            <i class="fa-solid fa-heart heart" ></i>
+                        </label>
+                       
+                    </div>
+                
+                <img src="standing_desk_image/new.webp" alt="new logo" class="new-icon">
+
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/stand_eight-removebg-preview.webp" alt="desk four" class="product-available">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                        STD-00049
+                    </div>
+    
+                    <div class="product-price">
+                        $125.99
+                    </div>
+                </div>
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-34">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-34" checked>
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-34">
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-34">
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-34">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-34"> <span>&#11088;</span> </label>
+                        <label for="r1-of-rising-desk-34"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-34"> <span>&#11088;</span> </label>
+                        <label for="r2-of-rising-desk-34"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-34"> <span>&#11088;</span> </label>
+                        <label for="r3-of-rising-desk-34"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-34"> <span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-34"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-34"> <span>&#11088;</span> </label>
+                        <label for="r5-of-rising-desk-34"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+                   Single stand height adjustable mini-desk with cup-container
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+            </button>        
+        </div>
+
+        <div class="item">
+
+            <div class="new-n-heart">
+
+                <input type="checkbox" id="fav35">
+
+                
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav35">
+                            <i class="fa-solid fa-heart heart" ></i>
+                        </label>
+                        
+                    </div>
+                
+                <img src="standing_desk_image/new.webp" alt="new logo" class="new-icon">
+
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/stand_nine-removebg-preview.webp" alt="desk three" class="product-available">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                        STD-00050
+                    </div>
+    
+                    <div class="product-price">
+                        $300.55
+                    </div>
+                </div>
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-35">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-35" checked>
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-35">
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-35">
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-35">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-35"> <span>&#11088;</span> </label>
+                        <label for="r1-of-rising-desk-35"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-35"> <span>&#11088;</span> </label>
+                        <label for="r2-of-rising-desk-35"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-35"> <span>&#11088;</span> </label>
+                        <label for="r3-of-rising-desk-35"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-35"> <span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-35"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-35"> <span>&#11088;</span> </label>
+                        <label for="r5-of-rising-desk-35"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+                    Single Stand mini-desk with mobile wheels 60 degrees tilt
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+            </button>        
+        </div>
+
+        <div class="item">
+
+            <div class="new-n-heart">
+
+                <input type="checkbox" id="fav36">
+
+               
+                    <div class="heart-container" onclick="playsound()">
+                        <label for="fav36">
+                            <i class="fa-solid fa-heart heart" ></i>
+                        </label>
+                    </div>
+               
+                
+                <img src="standing_desk_image/new.webp" alt="new logo" class="new-icon">
+
+            </div>
+
+            <a href="">
+                <img src="standing_desk_image/mini-rubbe.webp" alt="desk three" class="product-available">
+            </a>
+
+            <div class="item-info">
+                <div class="product-info">
+                    <div class="product-code">
+                        STD-00051
+                    </div>
+    
+                    <div class="product-price">
+                        $422.99
+                    </div>
+                </div>
+
+                <div class="rating-box">
+
+                    <input type="checkbox" class="rating-one" id="r1-of-rising-desk-36">
+                    <input type="checkbox" class="rating-two" id="r2-of-rising-desk-36" checked>
+                    <input type="checkbox" class="rating-three" id="r3-of-rising-desk-36">
+                    <input type="checkbox" class="rating-four" id="r4-of-rising-desk-36">
+                    <input type="checkbox" class="rating-five" id="r5-of-rising-desk-36">
+            
+                    <div class="rate-one star" onclick="playsound()">
+                        <label for="r1-of-rising-desk-36"> <span>&#11088;</span> </label>
+                        <label for="r1-of-rising-desk-36"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-two star" onclick="playsound()">
+                        <label for="r2-of-rising-desk-36"> <span>&#11088;</span> </label>
+                        <label for="r2-of-rising-desk-36"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-three star" onclick="playsound()">
+                        <label for="r3-of-rising-desk-36"> <span>&#11088;</span> </label>
+                        <label for="r3-of-rising-desk-36"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-four star" onclick="playsound()">
+                        <label for="r4-of-rising-desk-36"> <span>&#11088;</span> </label>
+                        <label for="r4-of-rising-desk-36"><i class="fa-solid fa-star"></i></label>
+                    </div>
+            
+                    <div class="rate-five star" onclick="playsound()">
+                        <label for="r5-of-rising-desk-36"> <span>&#11088;</span> </label>
+                        <label for="r5-of-rising-desk-36"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+    
+                <div class="product-description">
+                    Automatic height adjust standing desk for offices
+                </div>
+    
+            </div>
+
+            <button class="add-to-cart">
+                <span>Add to cart</span>
+                <span class="inner">
+                    <i class="fa-solid fa-cart-shopping front"></i>
+                    <i class="fa-solid fa-cart-shopping back"></i>       
+                </span>
+            </button>        
+        </div>
+    
+
+    </div>
+
+
+    <footer id="footer">
+
+        <div class="footer-box">
+
+            <div class="footer-item">
+
+                <div class="block-one">
+
+                    <div class="block-one-container">
+                        <img src="standing_desk_image/standing_desk_logo_img.webp" alt="standing desk logo" class="company-footer-logo">
+                    </div>            
+        
+                </div><br>
+
+                <div class="seperator">
+
+                </div><br>
+
+                <h4>Follow us</h4>
+    
+                <div class="sociallink">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+    
+                    <a href="#"><i class="fa-brands fa-square-instagram"></i></a>
+    
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+    
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                </div>                
+            </div> <!--Item end-->
+
+            <div class="footer-item">
+                <h4>Get help</h4>
+                <ul>
+                    <li>FAQ</li>
+                    <li>Shipping</li>
+                    <li>Payment</li>
+                    <li>Order Status</li>
+                </ul>
+            </div> <!--Item end-->
+           
+            <div class="footer-item">
+                <h4>Company</h4>
+                <ul>
+                    <li>Address</li>
+                    <li>About us</li>
+                    <li>Contact us</li>
+                    <li>Policy</li>
+                </ul>
+            </div> <!--Item end-->
+
+            <div class="footer-item">
+                <h4>Quick Links</h4>
+
+                <ul>
+                    <li><a href="standingDesk_Home_page.html">Home</a></li>
+                    <li><a href="standingDesk_risingdesk_page.html">Products</a></li>
+                    <li><a href="#">About us</a></li>
+                    <li><a href="standindDesk_ContactUs_page.html">Contact us</a></li>
+                </ul>
+            </div> <!--Item end-->
+
+            <div class="footer-item">
+
+                
+                <div class="footer-btn">
+                    <a href="standingDesk_basketPage.html"><i class="fa-solid fa-cart-shopping"></i> Cart</a>
+                </div>
+
+                <div class="footer-btn">
+                    <a href="standindDesk_ContactUs_page.html"><i class="fa-solid fa-address-card"></i> Contact us</a>
+                </div>
+            </div>
+
+
+        </div>
+
+        <div class="promotion-alert">
+
+            <span>Sign Up For Promotion Alerts</span> <img src="standing_desk_image/notifications-unscreen.gif" alt="noti" class="contact-gif">
+
+            <div class="sign-for-promo">
+                <input type="text" placeholder="Email Address">
+
+                <button>SUBMIT</button>
+            </div>
+
+
+        
+        </div>
+
+        <div class="seperator"></div> 
+
+        <div class="up-arrow-btn">
+            <a href="#header"><i class="fa-solid fa-angle-up"></i></a>
+        </div>
+
+        <!-- <div class="down-arrow-btn">
+            <a href="#footer"><i class="fa-solid fa-angle-down"></i></a>
+        </div> -->
+
+        <br><br><br>
+
+
+    </footer>
+
+
+    
+        <!-- js function for playing sound effect -->
+        <script>
+            function playsound()
+            {
+                var play = document.getElementById("pop-sound");
+                play.play();
+            }
+        </script>
+    
+</body>
+</html>

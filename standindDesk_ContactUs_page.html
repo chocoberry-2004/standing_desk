@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+
+    <link rel="stylesheet" href="standingDesk.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" >
+
+</head>
+<body>
+    <header id="header">
+
+        <!-- hidden radio button -->
+
+        <input type="radio" name="rdo-btn" id="sign-in">
+
+        <input type="radio" name="rdo-btn" id="rdo-close">
+
+        <!-- sign in sign up pop up box -->
+
+        <div class="pop-up-box sign-in-box">
+            <div class="message-box">
+
+                <form action="#" class="sign-up-form to-signup">
+
+                    <div class="form-inner-container">
+                        <span class="noti">Don't you have any account ?</span>
+
+
+                        <label for="sign-up" class="to-signup-page">To create a new account</label>
+
+                        <span class="hello">Hel...lo </span>
+
+                    </div>
+                    
+                </form>
+
+                <form action="#" class="sign-in-form">
+
+                    <h1>Sign in</h1>
+
+                    <div class="inp-container">
+
+                        <i class="fa-regular fa-user profile-icon"></i>
+
+                        <input class="inp" type="email" placeholder="someone@gmail.com" required autocomplete="off">
+
+
+
+                    </div>
+
+                    <div class="inp-container">
+
+                        <input type="checkbox" id="show-psw" checked>
+
+                        <i class="fa-solid fa-lock lock"></i>
+
+                        <!-- <i class="fa-solid fa-lock-open unlock"></i> -->
+
+                        <input class="inp psw" type="text" placeholder="Enter your password" required autocomplete="off" maxlength="8" minlength="8">
+
+                        <label for="show-psw" class="open-eye"><i class="fa-solid fa-eye  open-eye-icon"></i></label>
+
+                        <label for="show-psw" class="close-eye"><i class="fa-solid fa-eye-slash close-eye-icon"></i></label>
+
+                    </div>
+
+                    
+                    <label class="remember-psw-in"><input type="checkbox" name="#" id="remember-psw-in">Remember me</label>
+
+                    <div class="btn-container">
+
+                        <button class="form-btn">Forget Password</button>
+
+                        <input type="submit" name="#" value="Sign in" class="form-btn">
+
+                    </div>
+
+                 
+    
+                    <label for="rdo-close" class="rdo-close"><i class="fa-solid fa-xmark"></i></label>
+
+                </form>
+
+            </div>
+        </div>
+
+        <input type="radio" name="rdo-btn" id="sign-up">
+
+        <input type="radio" name="rdo-btn" id="sign-in">
+
+        <!-- sign - up - box -->
+        <div class="pop-up-box sign-up-box">
+            <div class="message-box">
+
+                <form action="#" class="sign-in-form">
+
+                    <h1>Sign up</h1>
+
+                    <!-- user name -->
+
+                    <div class="inp-container">
+
+                        <i class="fa-regular fa-user profile-icon"></i>
+
+                        <input class="inp" type="text" placeholder="User name"  required autocomplete="off" autofocus>
+
+                    </div>
+
+
+                    <!-- gmail input box -->
+
+                    <div class="inp-container">
+
+                        <i class="fa-regular fa-user profile-icon"></i>
+
+                        <input class="inp" type="email" placeholder="someone@gmail.com" required autocomplete="off">
+
+                    </div>
+
+
+                    <!-- password input box -->
+
+                    <div class="inp-container">
+
+                        <input type="checkbox" id="show-psw-tosignup" checked>
+
+                        <i class="fa-solid fa-lock lock"></i>
+
+                        <!-- <i class="fa-solid fa-lock-open unlock"></i> -->
+
+                        <input class="inp psw" type="text" placeholder="Enter your password" required autocomplete="off" maxlength="8" minlength="8">
+
+                        <label for="show-psw-tosignup" class="open-eye"><i class="fa-solid fa-eye  open-eye-icon"></i></label>
+
+                        <label for="show-psw-tosignup" class="close-eye"><i class="fa-solid fa-eye-slash close-eye-icon"></i></label>
+
+                    </div>
+
+                    <!-- confirm password -->
+
+                    <div class="inp-container">
+
+                        <input type="checkbox" id="show-confirm-psw" checked>
+
+                        <i class="fa-solid fa-lock lock"></i>
+
+                        <input type="text" class="inp confirm-psw" placeholder="Confirm password" required autocomplete="off" maxlength="8" minlength="8">
+
+                        <label for="show-confirm-psw" class="open-eye"><i class="fa-solid fa-eye  open-eye-icon"></i></label>
+
+                        <label for="show-confirm-psw" class="close-eye"><i class="fa-solid fa-eye-slash close-eye-icon"></i></label>
+
+                    </div>
+
+                    <!-- remember password checkbox -->
+
+                    <label class="remember-psw-up"> <input type="checkbox" id="remember-psw-up"> Remember me</label>
+
+                    <!-- button box -->
+                    <div class="btn-container">
+
+                        <button class="form-btn">Forget Password</button>
+
+                        <input type="submit" value="sign up" class="form-btn">
+
+                    </div>
+
+                   
+                    <!-- cross buton -->
+                    <label for="rdo-close" class="rdo-close"><i class="fa-solid fa-xmark"></i></label>
+
+                    <!-- to sign up with google -->
+                    <div class="or-sep-box">
+                        <div class="or-sep"></div><span>or</span><div class="or-sep"></div>
+                    </div>
+
+                    <div class="signup-google form-btn"><img src="standing_desk_image/google.webp" class="google-icon" alt="">Sign up with google</div>
+
+
+                </form>
+
+                
+                <form action="#" class="sign-up-form">
+
+                    <div class="form-inner-container">
+
+                        <span class="noti">Already have an account ?</span>
+
+
+                        <label for="sign-in" class="to-signup-page">To login to your account</label>
+
+                        <span class="hello">Hel...lo </span>
+                    </div>
+                    
+                </form>
+
+            </div>
+        </div>
+        
+
+        <!-- navigation bar -->
+
+        <input type="checkbox" id="menu-icon">
+
+        <nav> 
+
+            <!-- org logo -->
+            <div class="logo-container">
+                
+                <img src="standing_desk_image/standing_desk_logo_img.webp" alt="standing desk company logo">
+            
+            </div>
+
+            <!-- menu-button to display side bar menu -->
+            <label for="menu-icon"> <i class="fa-solid fa-bars menu-icon"></i></label>
+
+            <!-- search-bar section -->
+            <input type="checkbox" id="show-search">
+
+            <label for="show-search"><i class="fa-solid fa-magnifying-glass search-icon"></i></label>
+
+            <div class="search-container">
+                <input type="search" placeholder="Search here">
+                <label for="show-search"><i class="fa-solid fa-magnifying-glass"></i></label>
+            </div>  <!-- search-bar section -->
+
+
+            <!-- button to display sign in and sign up forms -->
+            <div class="sign-in-sign-up">
+                    <label for="sign-in">sign in</label>
+
+                    <label for="sign-up">sign up</label>                
+            </div>
+
+
+            
+            <div class="signin-signup-icon">
+
+                <input type="checkbox" id="signin-signup-icon">
+
+                <label for="signin-signup-icon">
+                    <i class="fa-solid fa-user"></i>
+                </label>
+
+                <div class="signin-signup-dialog">
+                    <div>
+                        <label for="sign-in">sign in</label>
+                    </div>
+
+                    <div>
+                        <label for="sign-up">sign up</label>  
+                    </div>
+                     
+                </div>
+            </div>
+
+        </nav>
+
+
+        <!-- under navigation bar elements container -->
+
+        <div class="header-section">
+
+            <!-- left side menu window -->
+
+            <aside class="side-bar">
+                <div class="menu-container">
+                    
+                        <div class="link-list"><a href="index.html">Home</a></div>
+
+                        <div class="seperator"></div>
+
+                         <!-- risign desk tab -->
+
+                         <input type="checkbox" name="rdo-drop" id="product-left-arrow" class="left-arrow">
+
+                         <div class="link-list product-left-arrow-container">                       
+ 
+                             <a href="standingDesk_risingdesk_page.html">Rising Desk</a> 
+ 
+                             <label for="product-left-arrow"><i class="fa-solid fa-angles-right product-left-arrow"></i></label>
+                         
+                         </div>
+ 
+                         <!-- drop down box -->
+                         <div class="product-drop-down">
+                             <div class="menu-container">
+                                 <div class="link-list"><a href="standingDesk_ProductDetail.html">Product Details</a></div>
+ 
+                                 <div class="seperator"></div>
+     
+                                 <div class="link-list"><a href="#">Order</a></div>
+                             </div>
+                            
+                         </div>
+ 
+                         <!-- drop down box -->
+ 
+                         <!-- risign desk tab -->
+ 
+                         <!-- Contact us tab -->
+ 
+                         <div class="seperator"></div>
+ 
+                         <input type="checkbox" name="rdo-drop" id="contact-left-arrow" class="left-arrow">
+ 
+                         <div class="link-list contact-left-arrow-container active-page">
+ 
+                             <a href="standindDesk_ContactUs_page.html">contact us</a>
+ 
+                             <label for="contact-left-arrow"><i class="fa-solid fa-angles-right contact-left-arrow"></i></label>
+                         
+                         </div>
+ 
+                         <!-- drop down box -->
+                         <div class="contact-drop-down">
+                             <div class="menu-container">
+                                 <div class="link-list"><a href="standingDesk_ProductDetail.html">About us</a></div>
+ 
+                                 <div class="seperator"></div>
+     
+                                 <div class="link-list"><a href="#">About Services</a></div>
+                             </div>
+                            
+                         </div>
+ 
+                          <!-- Contact us tab -->
+                        <div class="seperator"></div>
+
+                        <div class="link-list"><a href="standingDesk_HealthBenefit_page.html">Health Benefits</a></div>
+
+                        <div class="seperator"></div>
+
+                        <div class="link-list"><a href="standingDesk_basketPage.html">Basket</a></div>
+
+                </div>
+            
+            </aside>
+
+            <!-- Theme image -->
+
+            <div class="theme-container video-container contactus-bkg">
+
+  
+                    <div class="float-box">
+                        <div class="float-text">Standing Desk Ltd</div>
+
+                        <div class="float-btn"><label for="show-hide"><a href="#demovideo">Explore more...</a></label></div>
+
+                    </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+        <!-- seperator between two different section -->
+
+        <div class="belt">
+
+            <label for="show-hide"><i class="fa-solid fa-angle-down down-arrow"></i></label>
+    
+        </div>
+    
+        <!-- advertisement video -->
+    
+        <input type="checkbox" name="#" id="show-hide">
+    
+        <div class="hide"   id="demovideo">
+    
+            <div class="advertisement-box">
+                <iframe  src="https://www.youtube.com/embed/Cy8YB51qgjs" title="FlexiSpot Raved by Top Youtubers" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    
+            </div>
+        </div>
+    
+    
+         <!-- seperator between two different section -->
+        <div class="belt hide">
+            <label for="show-hide"><i class="fa-solid fa-angle-up down-arrow"></i></label>
+        </div>
+
+
+    <section class="arrival-title">
+        <h2>Contact Us</h2><br>
+
+        <div class="cross-rope-container">
+            <img src="standing_desk_image/cross_rope.webp" alt="cross">
+
+            <img src="standing_desk_image/cross_rope.webp" alt="cross">
+
+            <img src="standing_desk_image/cross_rope.webp" alt="cross">
+
+            <img src="standing_desk_image/cross_rope.webp" alt="cross">
+
+            <img src="standing_desk_image/cross_rope.webp" alt="cross">
+        </div>
+        <br>
+
+        <div class="seperator"></div>
+
+        <h3> We're waiting for you <span>&#128075;</span>.</h3>
+
+        <h4>We love to hear from you. Let us know how we can help</h4>
+
+        <h5>Let's Connect: We're here to help you. Whether you have a question, a comment or just want to chat, you can reach out to us through the contact form on this page, or by phone, email or socila media.</h5>    
+        
+        <br><br>
+
+        <p class="contact-type-to-choose">Contact Options</p>
+
+    
+    </section>
+
+    <div class="contact-section">
+        <audio src="standing_desk_image/multi-pop-1-188165.mp3" class="heart-pop-sound" id="pop-sound"></audio>
+
+        <div class="contact-mother">
+            <div class="contact-head">
+                    
+            </div>
+            <div class="contact-type">
+
+                <img src="standing_desk_image/speech-bubble-unscreen.gif" alt="chat" class="contact-gif">
+
+                <div class="text">
+                    <span class="contact-type-to-choose">Chat with Us</span>
+
+                    <p>Chat instantly with a customer experience team member (M-F 8-10am & 2-5pm CT).</p>
+                </div>
+
+            
+                <button class="via-chat" popovertarget="chat-section">
+                    <i class="fa-solid fa-message"></i> Chat us now
+                </button>
+
+                <div class="pop-up-window" popover id="chat-section">
+
+                    <button class="pop-up-exit" popovertarget="chat-section"><i class="fa-solid fa-xmark"></i></button>
+
+                    <div class="pop-up-center">
+                        <div class="chat-section contact-option" >
+                            <!-- chat gpt style -->
+                            <span class="help">How can I help you</span>                     
+
+                            <div class="chat-box">
+                                <input type="text" name="#" placeholder="Type here">
+
+                                <button popovertarget="chat-section"><i class="fa-solid fa-arrow-up"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-mother">
+            <div class="contact-head"></div>
+        
+            <div class="contact-type">
+
+                <img src="standing_desk_image/phone-unscreen.gif" alt="phone" class="contact-gif">
+
+                <div class="text">
+                    <span class="contact-type-to-choose">Call Us</span>
+                    
+                    <p class="red"> Hot Line No: <i class="fa-solid fa-phone-volume"></i> 01200 420877</p>
+
+                    <p>Call now to speak with one of our customer experience team members (M-F 8am-6pm CT)</p>    
+
+                </div>
+
+                
+                <button class="via-call" popovertarget="call-section"> 
+                    <i class="fa-solid fa-phone"></i> Call us now
+                </button>
+
+                <div class="pop-up-window"  popover id="call-section">
+
+                    <button class="pop-up-exit" popovertarget="call-section"><i class="fa-solid fa-xmark"></i></button>
+
+                    <div class="call-section contact-option">
+
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="contact-mother">
+            <div class="contact-head"></div>
+        
+            <div class="contact-type">
+
+                <img src="standing_desk_image/email-unscreen.gif" alt="email" class="contact-gif">
+
+                <div class="text">
+                    <span class="contact-type-to-choose">Mail Us</span>
+
+                    <p class="red">Sale@standingdesk@gmail.com</p>
+
+                    <p>Mail us with your question or concern and we'll get back to you in about 1 business day.</p>    
+
+                </div>
+
+                <button class="via-email" popovertarget="mail-section">
+                    <i class="fa-solid fa-envelope"></i> Send Email now
+                </button>
+
+                <div class="pop-up-window" popover id="mail-section">
+
+                    <button class="pop-up-exit" popovertarget="mail-section"><i class="fa-solid fa-xmark"></i></button>
+                    <div class="contact-option mail-section" >
+                        <!-- gmail style -->
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+
+
+        <script>
+            function playsound()
+            {
+                var play = document.getElementById("pop-sound");
+                play.play();
+            }
+        </script>
+
+
+    </div>
+
+    <div class="contact-section">
+        
+        <div class="contact-mother">
+            <div class="contact-head"></div>
+       
+            <div class="contact-type">
+                <img src="standing_desk_image/comments-unscreen.gif" alt="comment" class="contact-gif">
+
+                <div class="text">
+                    <span class="contact-type-to-choose">Comment & Suggest</span>
+
+                    <p>Comment and suggest for the services provided by company. </p>    
+
+                </div>
+
+                <button class="comment-here via-email" popovertarget="comment-section">
+                    <i class="fa-solid fa-comments"></i> Comment Here
+                </button> 
+
+                <div class="pop-up-window"  popover id="comment-section">
+
+                    <button class="pop-up-exit" popovertarget="comment-section"><i class="fa-solid fa-xmark"></i></button>
+
+                    <!-- <span>Comment Here</span> -->
+
+                    <div class="pop-up-center">
+
+                        <div class="contact-option comment-section">
+                        
+                            <form action="https://formsubmit.co/Sale@standingdesk@gmail.com" method="post" class="contact-form">                        
+                                
+                                <fieldset>
+                                    <legend>First Name</legend>
+
+                                    <input type="text" placeholder="Enter your first name" autocomplete="off" required>
+
+                                </fieldset>
+                    
+                                <br>
+
+                                <fieldset>
+                                    <legend>Last Name</legend>
+
+                                    <input type="text" placeholder="Enter your last name" autocomplete="off" required>
+
+                                </fieldset>
+                    
+                                <br>
+                    
+                                <!-- to use emoji reaction here -->
+
+                                <fieldset>
+                                    <legend>Comment here</legend>
+
+                                    <!-- non-resizable textarea -->
+
+                                    <textarea name="#"  placeholder="comment here"></textarea>
+
+                                </fieldset><br>
+
+                                <fieldset class="fieldset">
+                                    <legend>React for the services provided;</legend>
+                                        <div class="service-react">
+                                        
+                                            <div class="external-container">
+
+                                                <input type="radio" name="rdo-react" id="rec-good">
+                                                <div class="emoji emoji-good" onclick="playsound()">
+                                                    <label for="rec-good" class="emo">	&#128522;</label>
+                                                    <label for="rec-good"><i class="fa-solid fa-face-smile-beam"></i></label>
+                                                </div>  
+
+                                                <input type="radio" name="rdo-react" id="rec-notbad">
+                                                <div class="emoji emoji-notbad" onclick="playsound()">
+                                                    <label for="rec-notbad" class="emo">&#128529;</label>                                        
+                                                    <label for="rec-notbad"><i class="fa-solid fa-face-meh"></i></label>                                            
+                                                </div>  
+
+                                                <input type="radio" name="rdo-react" id="rec-bad">
+                                                <div class="emoji emoji-bad" onclick="playsound()">
+                                                    <label for="rec-bad" class="emo">&#128542;</label>                                           
+                                                    <label for="rec-bad"><i class="fa-solid fa-face-angry"></i></label>
+                                                </div>                                
+                                            </div>
+
+                                        </div>
+                                </fieldset><br>
+
+                                <fieldset class="fieldset">
+                                    <legend>Give rate services quality;</legend>
+                                    <div class="service-rating">
+
+                                        <div class="rating-box">
+
+                                            <input type="checkbox" id="rating-one" class="rating-one">
+                                            <input type="checkbox" id="rating-two" class="rating-two">
+                                            <input type="checkbox" id="rating-three" class="rating-three">
+                                            <input type="checkbox" id="rating-four" class="rating-four">
+                                            <input type="checkbox" id="rating-five" class="rating-five">
+                                    
+                                            <div class="rate-one star" onclick="playsound()">
+                                                <label for="rating-one"> <span>&#11088;</span> </label>
+                                                <label for="rating-one"><i class="fa-solid fa-star"></i></label>
+                                            </div>
+                                    
+                                            <div class="rate-two star" onclick="playsound()">
+                                                <label for="rating-two"> <span>&#11088;</span> </label>
+                                                <label for="rating-two"><i class="fa-solid fa-star"></i></label>
+                                            </div>
+                                    
+                                            <div class="rate-three star" onclick="playsound()">
+                                                <label for="rating-three"> <span>&#11088;</span> </label>
+                                                <label for="rating-three"><i class="fa-solid fa-star"></i></label>
+                                            </div>
+                                    
+                                            <div class="rate-four star" onclick="playsound()">
+                                                <label for="rating-four"> <span>&#11088;</span> </label>
+                                                <label for="rating-four"><i class="fa-solid fa-star"></i></label>
+                                            </div>
+                                    
+                                            <div class="rate-five star" onclick="playsound()">
+                                                <label for="rating-five"> <span>&#11088;</span> </label>
+                                                <label for="rating-five"><i class="fa-solid fa-star"></i></label>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </fieldset><br>
+
+                                <button class="via-email" popovertarget="comment-section">
+                                    Submit <i class="fa-solid fa-arrow-right-long"></i>                         
+                                </button>
+                    
+                            </form>
+
+                        </div>
+
+                    </div>
+
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="contact-mother">
+            <div class="contact-head"></div>
+       
+
+            <div class="contact-type">
+                <img src="standing_desk_image/location-unscreen.gif" alt="location" class="contact-gif">
+
+                <div class="text">
+                    <span class="contact-type-to-choose">Location & address</span>
+
+                    <p>   <i class="fa-solid fa-house"></i> Studio 1 Primrose Studios, Primrose Road, Clitheroe. BB7 1BT </p>    
+
+                </div>
+
+                <button class="via-email" popovertarget="google-map" >
+                    <i class="fa-solid fa-location-dot"></i>  Our location  
+                </button>
+
+                <div class="pop-up-window" popover id="google-map">
+
+                    <button class="pop-up-exit" popovertarget="google-map"><i class="fa-solid fa-xmark"></i></button>
+
+                    <div class="pop-up-center">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d158858.182370726!2d-0.10159865000000001!3d51.52864165!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4870cbd5a6ebad75%3A0x8f651347cdb87cce!2sThe%20Standing%20Desk%20Company!5e0!3m2!1sen!2smm!4v1744141606445!5m2!1sen!2smm"  allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="contact-mother">
+            <div class="contact-head"></div>        
+
+            <div class="contact-type">
+                <img src="standing_desk_image/subscribe.gif" alt="subscribe" class="contact-gif">
+
+                <div class="social-text">
+                    <span class="contact-type-to-choose">Subscribe & Follow</span>
+                <p> Subscribe & Follow with the following link  <i class="fa-solid fa-link"></i></p>
+                </div>
+
+                <div class="social-link">
+
+                    <span> Social Media Link:</span><br>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        
+                    <a href="#"><i class="fa-brands fa-square-instagram"></i></a>
+        
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+
+
+            </div>
+
+        </div>
+    </div>
+
+    <div class="belt">
+
+    </div>
+
+
+    <footer id="footer">
+
+        <div class="footer-box">
+
+            <div class="footer-item">
+
+                <div class="block-one">
+
+                    <div class="block-one-container">
+                        <img src="standing_desk_image/standing_desk_logo_img.webp" alt="standing desk logo" class="company-footer-logo">
+                    </div>            
+        
+                </div><br>
+
+                <div class="seperator">
+
+                </div><br>
+
+                <h4>Follow us</h4>
+    
+                <div class="sociallink">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+    
+                    <a href="#"><i class="fa-brands fa-square-instagram"></i></a>
+    
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+    
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                </div>                
+            </div> <!--Item end-->
+
+            <div class="footer-item">
+                <h4>Get help</h4>
+                <ul>
+                    <li>FAQ</li>
+                    <li>Shipping</li>
+                    <li>Payment</li>
+                    <li>Order Status</li>
+                </ul>
+            </div> <!--Item end-->
+           
+            <div class="footer-item">
+                <h4>Company</h4>
+                <ul>
+                    <li>Address</li>
+                    <li>About us</li>
+                    <li>Contact us</li>
+                    <li>Policy</li>
+                </ul>
+            </div> <!--Item end-->
+
+            <div class="footer-item">
+                <h4>Quick Links</h4>
+
+                <ul>
+                    <li><a href="standingDesk_Home_page.html">Home</a></li>
+                    <li><a href="standingDesk_risingdesk_page.html">Products</a></li>
+                    <li><a href="#">About us</a></li>
+                    <li><a href="standindDesk_ContactUs_page.html">Contact us</a></li>
+                </ul>
+            </div> <!--Item end-->
+
+            <div class="footer-item">
+
+                <div class="footer-btn">
+                    <a href="standingDesk_basketPage.html"><i class="fa-solid fa-cart-shopping"></i> Cart</a>
+                </div>
+
+                <div class="footer-btn">
+                    <a href="standindDesk_ContactUs_page.html"><i class="fa-solid fa-address-card"></i> Contact us</a>
+                </div>
+            </div>
+
+
+        </div>
+
+        <div class="promotion-alert">
+
+            <span>Sign Up For Promotion Alerts</span> <img src="standing_desk_image/notifications-unscreen.gif" alt="noti" class="contact-gif">
+
+            <div class="sign-for-promo">
+                <input type="text" placeholder="Email Address">
+
+                <button>SUBMIT</button>
+            </div>
+
+
+        
+        </div>
+
+        <div class="seperator"></div> 
+
+        <div class="up-arrow-btn">
+            <a href="#header"><i class="fa-solid fa-angle-up"></i></a>
+        </div>
+
+        <!-- <div class="down-arrow-btn">
+            <a href="#footer"><i class="fa-solid fa-angle-down"></i></a>
+        </div> -->
+
+        <br><br><br>
+
+
+    </footer>
+
+</body>
+</html>

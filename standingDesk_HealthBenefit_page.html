@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>health benefits of standing desk</title>
+    <link rel="stylesheet" href="standingDesk.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" >
+</head>
+<body class="health-body">
+
+    <header id="header">
+
+        <!-- hidden radio button -->
+
+        <input type="radio" name="rdo-btn" id="sign-in">
+
+        <input type="radio" name="rdo-btn" id="rdo-close">
+
+        <!-- sign in sign up pop up box -->
+
+        <div class="pop-up-box sign-in-box">
+            <div class="message-box">
+
+                <form class="sign-up-form to-signup">
+
+                    <div class="form-inner-container">
+                        <span class="noti">Don't you have any account ?</span>
+
+
+                        <label for="sign-up" class="to-signup-page">To create a new account</label>
+
+
+                        <span class="hello">Hel...lo </span>
+
+                    </div>
+                    
+                </form>
+
+                <form class="sign-in-form">
+
+                    <h1>Sign in</h1>
+
+                    <div class="inp-container">
+
+                        <i class="fa-regular fa-user profile-icon"></i>
+
+                        <input class="inp" type="email" placeholder="someone@gmail.com" required autocomplete="off" autofocus>
+
+
+
+                    </div>
+
+                    <div class="inp-container">
+
+                        <input type="checkbox" id="show-psw" checked>
+
+                        <i class="fa-solid fa-lock lock"></i>
+
+                        <!-- <i class="fa-solid fa-lock-open unlock"></i> -->
+
+                        <input class="inp psw" type="text" placeholder="Enter your password" required autocomplete="off" maxlength="8" minlength="8">
+
+                        <label for="show-psw" class="open-eye"><i class="fa-solid fa-eye  open-eye-icon"></i></label>
+
+                        <label for="show-psw" class="close-eye"><i class="fa-solid fa-eye-slash close-eye-icon"></i></label>
+
+                    </div>
+
+                    
+                    <label class="remember-psw-in"><input type="checkbox" id="remember-psw-in">Remember me</label>
+
+                    <div class="btn-container">
+
+                        <button class="form-btn">Forget Password</button>
+
+                        <input type="submit" value="Sign in" class="form-btn">
+
+                    </div>
+
+                 
+    
+                    <label for="rdo-close" class="rdo-close"><i class="fa-solid fa-xmark"></i></label>
+
+                </form>
+
+            </div>
+        </div>
+
+        <input type="radio" name="rdo-btn" id="sign-up">
+
+        <input type="radio" name="rdo-btn" id="sign-in">
+
+        <!-- sign - up - box -->
+        <div class="pop-up-box sign-up-box">
+            <div class="message-box">
+
+                <form class="sign-in-form">
+
+                    <h1>Sign up</h1>
+
+                    <!-- user name -->
+
+                    <div class="inp-container">
+
+                        <i class="fa-regular fa-user profile-icon"></i>
+
+                        <input class="inp" type="text" placeholder="User name"  required autocomplete="off">
+
+                    </div>
+
+
+                    <!-- gmail input box -->
+
+                    <div class="inp-container">
+
+                        <i class="fa-regular fa-user profile-icon"></i>
+
+                        <input class="inp" type="email" placeholder="someone@gmail.com" required autocomplete="off">
+
+                    </div>
+
+
+                    <!-- password input box -->
+
+                    <div class="inp-container">
+
+                        <input type="checkbox" id="show-psw-tosignup" checked>
+
+                        <i class="fa-solid fa-lock lock"></i>
+
+                        <!-- <i class="fa-solid fa-lock-open unlock"></i> -->
+
+                        <input class="inp psw" type="text" placeholder="Enter your password" required autocomplete="off" maxlength="8" minlength="8">
+
+                        <label for="show-psw-tosignup" class="open-eye"><i class="fa-solid fa-eye  open-eye-icon"></i></label>
+
+                        <label for="show-psw-tosignup" class="close-eye"><i class="fa-solid fa-eye-slash close-eye-icon"></i></label>
+
+                    </div>
+
+                    <!-- confirm password -->
+
+                    <div class="inp-container">
+
+                        <input type="checkbox" id="show-confirm-psw" checked>
+
+                        <i class="fa-solid fa-lock lock"></i>
+
+                        <input type="text" class="inp confirm-psw" placeholder="Confirm password" required autocomplete="off" maxlength="8" minlength="8">
+
+                        <label for="show-confirm-psw" class="open-eye"><i class="fa-solid fa-eye  open-eye-icon"></i></label>
+
+                        <label for="show-confirm-psw" class="close-eye"><i class="fa-solid fa-eye-slash close-eye-icon"></i></label>
+
+                    </div>
+
+                    <!-- remember password checkbox -->
+
+                    <label class="remember-psw-up"> <input type="checkbox" id="remember-psw-up"> Remember me</label>
+
+                    <!-- button box -->
+                    <div class="btn-container">
+
+                        <button class="form-btn">Forget Password</button>
+
+                        <input type="submit" value="sign up" class="form-btn">
+
+                    </div>
+
+                   
+                    <!-- cross buton -->
+                    <label for="rdo-close" class="rdo-close"><i class="fa-solid fa-xmark"></i></label>
+
+                    <!-- to sign up with google -->
+                    <div class="or-sep-box">
+                        <div class="or-sep"></div><span>or</span><div class="or-sep"></div>
+                    </div>
+
+                    <div class="signup-google form-btn"><img src="standing_desk_image/google.webp" class="google-icon" alt="">Sign up with google</div>
+
+
+                </form>
+
+                
+                <form class="sign-up-form">
+
+                    <div class="form-inner-container">
+
+                        <span class="noti">Already have an account ?</span>
+
+
+                        <label for="sign-in" class="to-signup-page">To login to your account</label>
+
+                        <span class="hello">Hel...lo </span>
+
+                    </div>
+                    
+                </form>
+
+            </div>
+        </div>
+        
+
+        <!-- navigation bar -->
+
+        <input type="checkbox" id="menu-icon">
+
+        <nav> 
+
+            <!-- org logo -->
+            <div class="logo-container">
+                
+                <img src="standing_desk_image/standing_desk_logo_img.webp" alt="logo">
+            </div>
+            <h2 class="company-name">Standing Desk Ltd</h2>
+
+            <!-- menu-button to display side bar menu -->
+            <label for="menu-icon"> <i class="fa-solid fa-bars menu-icon"></i></label>
+
+            <!-- search-bar section -->
+            <input type="checkbox" id="show-search">
+
+            <label for="show-search"><i class="fa-solid fa-magnifying-glass search-icon"></i></label>
+
+            <div class="search-container">
+                <input type="search" placeholder="Search here">
+                <label for="show-search"><i class="fa-solid fa-magnifying-glass"></i></label>
+            </div>  <!-- search-bar section -->
+
+
+            <!-- button to display sign in and sign up forms -->
+            <div class="sign-in-sign-up">
+                    <label for="sign-in">sign in</label>
+
+                    <label for="sign-up">sign up</label>                
+            </div>
+
+
+
+            <div class="signin-signup-icon">
+
+                <input type="checkbox" id="signin-signup-icon">
+
+                <label for="signin-signup-icon">
+                    <i class="fa-solid fa-user"></i>
+                </label>
+
+                <div class="signin-signup-dialog">
+                    <div>
+                        <label for="sign-in">sign in</label>
+                    </div>
+
+                    <div>
+                        <label for="sign-up">sign up</label>  
+                    </div>
+                     
+                </div>
+            </div>
+
+           
+        </nav>
+
+
+        <!-- under navigation bar elements container -->
+
+        <div class="header-section">
+
+            <!-- left side menu window -->
+
+            <aside class="side-bar">
+                <div class="menu-container">
+                    
+                        <div class="link-list"><a href="index.html">Home</a></div>
+
+                        <div class="seperator"></div>
+
+                        <!-- risign desk tab -->
+
+                        <input type="checkbox" name="rdo-drop" id="product-left-arrow" class="left-arrow">
+
+                        <div class="link-list product-left-arrow-container">                       
+
+                            <a href="standingDesk_risingdesk_page.html">Rising Desk</a> 
+
+                            <label for="product-left-arrow"><i class="fa-solid fa-angles-right product-left-arrow"></i></label>
+                        
+                        </div>
+
+                        <!-- drop down box -->
+                        <div class="product-drop-down">
+                            <div class="menu-container">
+                                <div class="link-list"><a href="standingDesk_ProductDetail.html">Product Details</a></div>
+
+                                <div class="seperator"></div>
+    
+                                <div class="link-list"><a href="#">Order</a></div>
+                            </div>
+                           
+                        </div>
+
+                        <!-- drop down box -->
+
+                        <!-- risign desk tab -->
+
+                        <!-- Contact us tab -->
+
+                        <div class="seperator"></div>
+
+                        <input type="checkbox" name="rdo-drop" id="contact-left-arrow" class="left-arrow">
+
+                        <div class="link-list contact-left-arrow-container">
+
+                            <a href="standindDesk_ContactUs_page.html">contact us</a>
+
+                            <label for="contact-left-arrow"><i class="fa-solid fa-angles-right contact-left-arrow"></i></label>
+                        
+                        </div>
+
+                        <!-- drop down box -->
+                        <div class="contact-drop-down">
+                            <div class="menu-container">
+                                <div class="link-list"><a href="standingDesk_ProductDetail.html">About us</a></div>
+
+                                <div class="seperator"></div>
+    
+                                <div class="link-list"><a href="#">About Services</a></div>
+                            </div>
+                           
+                        </div>
+
+                         <!-- Contact us tab -->
+
+                        <div class="seperator"></div>
+
+                        <div class="link-list active-page"><a href="standingDesk_HealthBenefit_page.html">Health Benefits</a></div>
+
+                        <div class="seperator"></div>
+
+                        <div class="link-list"><a href="standingDesk_basketPage.html">Basket</a></div>
+
+                </div>
+            
+            </aside>
+
+
+            <!-- Theme image -->
+
+            <div class="theme-container health-benefit-theme">
+                    
+                    <div class="float-box hb-float-box">
+                        <div class="float-text">Standing Desk Ltd</div>
+
+                        <div class="float-btn"><a href="#demovideo">Explore more...</a></div>
+
+                    </div>
+
+            </div>
+
+            
+
+        </div>
+
+
+    </header>
+
+     <!-- seperator between two different section -->
+
+    <div class="belt">
+
+    </div>
+
+ 
+
+    <section class="arrival-title hb-title">
+        
+        <h2>Amazing Benefits of using standing desk:</h2><br>
+
+        <div class="seperator"></div>
+        <br><br>
+
+
+        <div class="audio-container">
+            <button onclick="playsound()"> <i class="fa-solid fa-headphones"></i> </button>
+            <audio src="standing_desk_image/health_benefits_STD.mp3" controls id="hb-audio"></audio>
+        </div>
+    
+    </section>
+
+     <!-- js function for playing sound effect -->
+     <script>
+        function playsound()
+        {
+            var play = document.getElementById("hb-audio");
+            play.play();
+        }
+    </script>
+
+    <div class="health-benefit">
+
+        <i class="fa-solid fa-quote-left"></i>
+
+        So is it better to sit or better to stand when doing work? At least as it relates to focus and productivity, the answer is: both.
+
+        <i class="fa-solid fa-quote-right"></i>
+
+    </div>
+
+
+    <div class="benefit-facts">
+
+        <!-- title and quote -->
+        <div class="linetext-container">
+            <div class="line-n-text"></div>
+                <span>Our bodies were built to move</span>
+            <div class="line-n-text"></div>
+    
+        </div>
+       
+        <div class="hb-text-n-vd">
+            <div>
+                <div class="blue-head">
+                    <div>
+                        <i class="fa-regular fa-star"><span>Increase Energy</span></i>
+                    </div>              
+                </div>
+
+                <div class="health-desc">
+                    Using a standing desk helps create the movement needed to improve circulation and deliver oxygen to the brain, which increases energy and attentiveness.
+                </div>
+        
+                <div class="blue-head">
+                    <div>
+                        <i class="fa-regular fa-star"> <span>Improve Mood</span></i>
+                    </div>              
+                </div>
+
+                <div class="health-desc">
+                    People who sit for more than six hours per day show more signs of psychological distress than those who sit less. Standing at your desk has been shown to improve mood and reduce depression, fatigue, and tension.            
+                </div>
+            </div>
+
+            <img src="standing_desk_image/Bamboo_Board_Example.gif" alt="bamboo board" class="hb-gif">
+          
+
+        </div>
+
+        <!-- title and quote -->
+           
+        <div class="linetext-container">
+            <div class="line-n-text"></div>
+                <span>Stand up for your health</span>
+            <div class="line-n-text"></div>
+    
+        </div>
+
+        <div class="hb-text-n-vd">
+
+            <img src="standing_desk_image/stand-up-for-your-health.gif" alt="stand up for your health" class="hb-gif">
+
+            <div>
+                <div class="blue-head">
+                    <div>
+                        <i class="fa-regular fa-star"> <span>Harness joint & muscle movement</span></i>
+                    </div>              
+                </div>
+
+                <div class="health-desc">
+                    The musculoskeletal movement required to consistently transition from sitting to standing counteracts the health repercussions of a sedentary workday routine.             </div>
+
+                <div class="blue-head">
+                    <div>
+                        <i class="fa-regular fa-star"> <span>Boost productivity</span></i>
+                    </div>              
+                </div>
+
+                <div class="health-desc">
+                    Standing at your desk has been shown to raise productivity by up to 45%.            
+                </div>
+
+            </div>
+
+
+
+        </div>
+
+        <!-- title and quote -->
+        <div class="linetext-container">
+            <div class="line-n-text"></div>
+                <span>Improve your Ergonomics</span>
+            <div class="line-n-text"></div>
+    
+        </div>
+
+        <div class="hb-text-n-vd">
+
+            <div>
+                <div class="blue-head">
+                    <div>
+                        <i class="fa-regular fa-star"> <span>Lose Weight</span></i>
+                    </div>              
+                </div>
+
+                <div class="health-desc">
+                    Lose almost six pounds a year by standing instead of sitting for six hours a day. Standing burns 12% more calories than sitting.            </div>
+
+                <div class="blue-head">
+                    <div>
+                        <i class="fa-regular fa-star"><span>Improve mental focus</span></i>
+                    </div>              
+                </div>
+
+                <div class="health-desc">
+                    Moving enhances the creation of new brain cells, improving critical thinking and focus.            
+                </div>
+
+            </div>
+
+            <img src="standing_desk_image/health-table.gif" alt="standing girl" class="hb-gif">
+
+          
+        </div>
+        <!-- title and quote -->
+        <div class="linetext-container">
+            <div class="line-n-text"></div>
+                <span>Happier, Wealthier ways to work</span>
+            <div class="line-n-text"></div>
+    
+        </div>
+
+
+        <div class="hb-text-n-vd">
+
+            <img src="standing_desk_image/improve-your-ergonomics.gif" alt="improve your ergonomics" class="hb-gif">
+
+            <div>
+                <div class="blue-head">
+                    <div>
+                        <i class="fa-regular fa-star"> <span>Lower the risk of disease</span></i>
+                    </div>              
+                </div>
+
+                <div class="health-desc">
+                    A sedentary, physically inactive lifestyle is the fourth leading cause of mortality worldwide. Standing has been linked to lower rates of heart attacks, strokes, and diabetes.            
+                </div>
+
+            
+                
+
+                <div class="blue-head">
+                    <div>
+                        <i class="fa-regular fa-star"> <span>Reduce Caffein Intake</span></i>
+                    </div>              
+                </div>
+
+                <div class="health-desc">
+                    Periodic standing sessions—rather than coffee or energy drinks—provide a more natural defense against those pesky afternoon crashes. 
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="hb-iframe">
+        <iframe src="https://www.youtube.com/embed/rWy3ORWQxi4?si=LGq6S3N35UaaMFou&amp;controls=0&rel=0&showinfo=0&modestbranding=1" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+       <div class="vd-to-text">
+        This is why you should get a standing desk. Standing has a lot of benefits. It improves your postures, reduces back pain, boosts your work productivity and so on. As someone who spends a lot of time looking at the computer every day, standing desk is really helpful in increasing your productivity because it helps to alleviate the tiredness. <br><br>
+
+        The height of the table can be adjusted from 60 to 124cm. There is a health coach controller that will send you reminders when you are seated for too long. <br><br>
+       
+        There is this cable spine to manage dangling cables, cable tray to hide plugs and cables, desk mat and mouse pad to prevent scratches on the table. The hover light bar can be attached to your monitor with four brightness and five color settings. The dual monitor arm with laptop holder is adjustable. <br><br>
+    
+        Feel free to move and rotate them. This center shelf can be placed anywhere on a table. It's a good place to keep your bigger items like your books, iPad or keyboard. For loose items I suggest using the Pegboard organizer panel. It's fully customizable with hooks, knobs, shelves, stationery holder and photo frame. <br><br>
+    
+    </div>
+
+    </div>
+
+
+    <footer id="footer">
+
+        <div class="footer-box">
+
+            <div class="footer-item">
+
+                <div class="block-one">
+
+                    <div class="block-one-container">
+                        <img src="standing_desk_image/standing_desk_logo_img.webp" alt="standing desk logo" class="company-footer-logo">
+                    </div>            
+        
+                </div><br>
+
+                <div class="seperator">
+
+                </div><br>
+
+                <h4>Follow us</h4>
+    
+                <div class="sociallink">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+    
+                    <a href="#"><i class="fa-brands fa-square-instagram"></i></a>
+    
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+    
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                </div>                
+            </div> <!--Item end-->
+
+            <div class="footer-item">
+                <h4>Get help</h4>
+                <ul>
+                    <li>FAQ</li>
+                    <li>Shipping</li>
+                    <li>Payment</li>
+                    <li>Order Status</li>
+                </ul>
+            </div> <!--Item end-->
+           
+            <div class="footer-item">
+                <h4>Company</h4>
+                <ul>
+                    <li>Address</li>
+                    <li>About us</li>
+                    <li>Contact us</li>
+                    <li>Policy</li>
+                </ul>
+            </div> <!--Item end-->
+
+            <div class="footer-item">
+                <h4>Quick Links</h4>
+
+                <ul>
+                    <li><a href="standingDesk_Home_page.html">Home</a></li>
+                    <li><a href="standingDesk_risingdesk_page.html">Products</a></li>
+                    <li><a href="#">About us</a></li>
+                    <li><a href="standindDesk_ContactUs_page.html">Contact us</a></li>
+                </ul>
+            </div> <!--Item end-->
+
+            <div class="footer-item">
+
+                <div class="footer-btn">
+                    <a href="standingDesk_basketPage.html"><i class="fa-solid fa-cart-shopping"></i> Cart</a>
+                </div>
+
+                <div class="footer-btn">
+                    <a href="standindDesk_ContactUs_page.html"><i class="fa-solid fa-address-card"></i> Contact us</a>
+                </div>
+            </div>
+
+
+        </div>
+
+        <div class="promotion-alert">
+
+            <span>Sign Up For Promotion Alerts</span> <img src="standing_desk_image/notifications-unscreen.gif" alt="noti" class="contact-gif">
+
+            <div class="sign-for-promo">
+                <input type="text" placeholder="Email Address">
+
+                <button>SUBMIT</button>
+            </div>
+
+
+        
+        </div>
+
+        <div class="seperator"></div> 
+
+        <div class="up-arrow-btn">
+            <a href="#header"><i class="fa-solid fa-angle-up"></i></a>
+        </div>
+
+        <!-- <div class="down-arrow-btn">
+            <a href="#footer"><i class="fa-solid fa-angle-down"></i></a>
+        </div> -->
+
+        <br><br><br>
+
+
+    </footer>
+
+</body>
+</html>
